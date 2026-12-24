@@ -12,6 +12,7 @@ remaining, role-ambiguous type_labels (e.g. "psychiatrique de suivi",
 "SECOP") — by cross-referencing what fonction that same author's other
 entries in this batch already resolved to.
 """
+
 from __future__ import annotations
 
 import re
@@ -55,7 +56,9 @@ class RawObservation:
     urgency: str | None
     author: str | None
     fonction: str | None
-    fonction_source: str | None  # "explicit" | "type_label" | "cross_reference" | "unresolved"
+    fonction_source: (
+        str | None
+    )  # "explicit" | "type_label" | "cross_reference" | "unresolved"
     validated_at: datetime | None
     body: str
     source_document: str
@@ -82,12 +85,9 @@ def parse_observations(cleaned_text: str, source_document: str) -> list[RawObser
         author = fonction = fonction_source = validated_at = None
         body_lines = lines[idx + 1 :]
 
-        if status_match := _STATUS_MODIFIED_RE.match(status_line):
-            author = status_match["name"].strip()
-            fonction = status_match["fonction"].strip()
-            fonction_source = "explicit"
-            validated_at = _parse_datetime(status_match["date"], status_match["time"])
-        elif status_match := _STATUS_MANUAL_RE.match(status_line):
+        if (status_match := _STATUS_MODIFIED_RE.match(status_line)) or (
+            status_match := _STATUS_MANUAL_RE.match(status_line)
+        ):
             author = status_match["name"].strip()
             fonction = status_match["fonction"].strip()
             fonction_source = "explicit"
@@ -102,7 +102,9 @@ def parse_observations(cleaned_text: str, source_document: str) -> list[RawObser
             RawObservation(
                 type_label=title_match["type"].strip(),
                 date=datetime.strptime(title_match["date"], "%d/%m/%Y").date(),
-                urgency=title_match["urgency"].strip() if title_match["urgency"] else None,
+                urgency=title_match["urgency"].strip()
+                if title_match["urgency"]
+                else None,
                 author=author,
                 fonction=fonction,
                 fonction_source=fonction_source,

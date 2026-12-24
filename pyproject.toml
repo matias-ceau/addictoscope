@@ -11,9 +11,11 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "pyright>=1.1.414",
     "pytest",
     "python-docx>=1.2.0",
     "reportlab>=5.0.1",
+    "ruff>=0.17.8",
 ]
 
 [build-system]
@@ -22,3 +24,13 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/addictoscope"]
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+# Fictional notes read better as a list of lines.
+ignore = ["FLY002"]
+
+[tool.pyright]
+include = ["src"]

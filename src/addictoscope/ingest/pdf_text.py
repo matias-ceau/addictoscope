@@ -1,4 +1,5 @@
 """Per-page text extraction from a CSAPA "fiche d'observations" PDF export."""
+
 from __future__ import annotations
 
 from pathlib import Path

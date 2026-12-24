@@ -7,6 +7,7 @@ an observation's body text in two. Stripping it line-by-line and
 concatenating what remains lets an observation read as one continuous block
 regardless of where the original page breaks fell.
 """
+
 from __future__ import annotations
 
 import re
