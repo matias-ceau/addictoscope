@@ -1,5 +1,18 @@
 # addictoscope
 
+[![Pages](https://github.com/matias-ceau/addictoscope/actions/workflows/pages.yml/badge.svg)](https://github.com/matias-ceau/addictoscope/actions/workflows/pages.yml)
+
+> **In English.** addictoscope turns long French clinical notes from addiction
+> medicine into a chronological timeline of care, where every event links back
+> to its source note. Documents are pseudonymised **in the browser**; only
+> pseudonymised, human-reviewed and verified pages can be sent to an online
+> model, and only with your own API key. This is a **research prototype
+> (v0.1.0)**, evaluated in this repository on **fictional** records. It is not
+> a medical device, and pseudonymised notes remain personal health data: no
+> claim of GDPR compliance is made. The interface and the documentation are in
+> French. [Live demo](https://matias-ceau.github.io/addictoscope/) (fictional
+> records, no key needed).
+
 Pipeline open-source transformant du texte libre issu de notes médicales
 (addictologie) en infographies structurées et synthèses de données. Le
 projet démarre uniquement avec la brique **frise chronologique** :
@@ -11,6 +24,33 @@ que de rester noyé dans les fluctuations événementielles du quotidien.
 (démonstration sur des dossiers fictifs ; tout s'exécute dans le navigateur,
 rien n'est envoyé sans une clé saisie par l'utilisateur).
 
+![Relecture des éléments identifiants détectés dans un dossier fictif](docs/images/relecture.png)
+
+![Frise chronologique du même dossier fictif](docs/images/frise.png)
+
+*Démonstration, dossier fictif « Crack, rue et psychotraumatisme » : relecture
+des éléments détectés, puis frise. Les noms sont inventés.*
+
+## Statut et limites
+
+Version **0.1.0**, prototype de recherche ([journal des versions](CHANGELOG.md)).
+
+- **Pas un dispositif médical**, et pas de conformité RGPD revendiquée. Un
+  usage sur de vrais dossiers demande un cadre légal et l'avis du DPO
+  ([note RGPD](docs/rgpd-pseudonymisation.md)).
+- **La relecture humaine est obligatoire** : un nom qu'aucun détecteur n'a
+  repéré reste lisible, et la vérification finale ne le signale pas.
+- **Pseudonymisation** : 681 identifiants fictifs sur 682 retirés, mais sur les
+  documents qui ont servi à corriger les règles. Avec les règles d'avant
+  l'arrivée des six dossiers longs : 303 sur 311 (97,4 %), et 14 adresses sur
+  19. 78 masques sur 4 357 posés à tort (1,7 %). Données synthétiques, petit
+  échantillon : [méthode, oublis et limites](docs/evaluation-pseudonymisation.md).
+- **Frise** : 88 % des événements attendus retrouvés sur les dossiers fictifs ;
+  sur les dossiers longs, au moins 55 % des événements produits sont attendus.
+  Chaque événement est à vérifier dans sa source.
+- **Scans** : lus et masqués, mais presque pas évalués. **Écriture
+  manuscrite** : non prise en charge.
+
 ## Principes
 
 - **UI** : en français.
@@ -18,7 +58,7 @@ rien n'est envoyé sans une clé saisie par l'utilisateur).
 - **Application web** (`web/`) : TypeScript + React, servie comme un site
   statique. Elle tourne sur des postes modestes, sans installation. Le
   Python reste la couche de modélisation, de référence et d'évaluation.
-- **Confidentialité** : conformité RGPD visée. La pseudonymisation des PDF
+- **Confidentialité** : conformité RGPD visée, non démontrée. La pseudonymisation des PDF
   se fait **dans le navigateur**, avant tout passage dans un pipeline IA. Les
   exemples (`data/anonymized/`) sont traités comme si les noms étaient réels.
   Voir [`docs/rgpd-pseudonymisation.md`](docs/rgpd-pseudonymisation.md).
@@ -37,7 +77,7 @@ scripts/             génération des documents d'exemple fictifs
 data/anonymized/     documents d'exemple **synthétiques** : PDF, Word, texte (+ ground_truth.json : identifiants fictifs plantés, voir data/anonymized/README.md)
 data/anonymized/dossiers/  dossiers cliniques fictifs complets, avec frise et contradictions attendues
 data/processed/      sorties structurées d'exemple
-docs/                cahier des charges, templates, références, note RGPD
+docs/                cahier des charges, templates, références, note RGPD, évaluation de la pseudonymisation
 ```
 
 Ce dépôt est public et ne contient aucune donnée patient réelle — les
@@ -229,14 +269,30 @@ uv sync
 
 ## Tests
 
+L'intégration continue lance les tests web et Python, la vérification des types
+et ruff sur chaque pull request et chaque push ; le site n'est déployé que s'ils
+passent. Les tests de bout en bout (`npm run e2e`) se lancent à la main.
+
 ```bash
 uv run pytest tests/ -v                        # Python
+uv run ruff check && uv run pyright            # style et types (Python)
+cd web && npm run typecheck                    # types (web)
 cd web && npm test                             # règles, masquage et vérification sur les documents fictifs
 cd web && npm run e2e                          # parcours complet dans Chromium, aucune requête externe
 uv run python scripts/make_synthetic_pdfs.py   # régénère les PDF fictifs
 uv run python scripts/make_synthetic_texts.py  # puis la note Word et la note texte fictives
 uv run python scripts/make_fictional_dossiers.py  # puis les dossiers cliniques fictifs
 ```
+
+### Qualité de la pseudonymisation (documents fictifs)
+
+```bash
+cd web && npx vite-node scripts/eval-pseudonymisation.ts --history   # rien n'est envoyé
+```
+
+Compare le PDF masqué aux identifiants plantés de `ground_truth.json` et écrit
+[`data/processed/pseudonymisation/rapport.md`](data/processed/pseudonymisation/rapport.md).
+Lecture : [docs/evaluation-pseudonymisation.md](docs/evaluation-pseudonymisation.md).
 
 ### Qualité de la frise (modèle réel, dossiers fictifs)
 
@@ -312,6 +368,11 @@ installé : `PW_CHROMIUM=/usr/bin/chromium npm run e2e`.
 - 🔜 Plus tard : les scans (PDF image), puis l'écriture manuscrite
   (ordonnances, annotations), lue de travers par l'OCR et masquée seulement
   si un indice l'entoure (« Mr. », « Dr »).
+
+## Citer
+
+Voir [`CITATION.cff`](CITATION.cff) ; la version 0.1.0 correspond à l'étiquette
+`v0.1.0`.
 
 ## Licence
 
