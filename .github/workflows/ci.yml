@@ -1,0 +1,51 @@
+# Tests, type checks and lint. Pages (pages.yml) calls this same workflow on
+# main and deploys only when it passes.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - uses: actions/cache@v4
+        with:
+          path: web/public/models
+          key: models-${{ hashFiles('web/scripts/fetch-model.mjs') }}
+      - run: npm ci
+      # npm ci only warns when a model cannot be fetched, and the tests that
+      # need it are then skipped: here that must fail instead.
+      - name: Check that the local models are there
+        run: |
+          test -s public/models/Xenova/camembert-ner/onnx/model_quantized.onnx
+          test -s public/models/paddleocr/PP-OCRv6_det_small.onnx
+          test -s public/models/paddleocr/PP-OCRv6_rec_small.onnx
+      - run: npm run typecheck
+      - run: npm test
+
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run ruff check
+      - run: uv run ruff format --check
+      - run: uv run pyright
+      - run: uv run pytest -q
