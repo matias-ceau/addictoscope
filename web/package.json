@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "check-models": "test -s public/models/Xenova/camembert-ner/onnx/model_quantized.onnx && test -s public/models/paddleocr/PP-OCRv6_det_small.onnx && test -s public/models/paddleocr/PP-OCRv6_rec_small.onnx",
     "typecheck": "tsc --noEmit",
     "build": "npm run typecheck && vite build",
     "preview": "vite preview",

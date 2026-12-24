@@ -31,11 +31,7 @@ jobs:
       - run: npm ci
       # npm ci only warns when a model cannot be fetched, and the tests that
       # need it are then skipped: here that must fail instead.
-      - name: Check that the local models are there
-        run: |
-          test -s public/models/Xenova/camembert-ner/onnx/model_quantized.onnx
-          test -s public/models/paddleocr/PP-OCRv6_det_small.onnx
-          test -s public/models/paddleocr/PP-OCRv6_rec_small.onnx
+      - run: npm run check-models
       - run: npm run typecheck
       - run: npm test
 
