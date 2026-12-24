@@ -6,6 +6,7 @@ of tracks per kind per patient (the paper's "Psychopatho 1/2",
 "Médicaments 1/2", "Autre" slots are a paper-space constraint, not a
 clinical one).
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -30,6 +31,7 @@ class UsageMode(Enum):
     whether craving is a state exclusive with usage or a co-occurring
     symptom that can overlap another mode.
     """
+
     USAGE = "usage"
     INTOXICATION = "intoxication"
     SEVRAGE = "sevrage"

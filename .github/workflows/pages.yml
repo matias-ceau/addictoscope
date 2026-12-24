@@ -1,5 +1,5 @@
 # Publish the web app (demonstration on fictional dossiers) to GitHub Pages
-# on each push to main. Everything runs in the visitor's browser: the page
+# on each push to main, once the tests (ci.yml) pass. Everything runs in the visitor's browser: the page
 # holds no key and sends nothing unless the visitor enters their own.
 name: Pages
 
@@ -18,7 +18,11 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
   build:
+    needs: ci
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -31,8 +35,13 @@ jobs:
           cache: npm
           cache-dependency-path: web/package-lock.json
       # postinstall copies the runtime assets and fetches the local models
-      # (NER, OCR) so the page serves them itself.
+      # (NER, OCR) so the page serves them itself; without them, no deployment.
+      - uses: actions/cache@v4
+        with:
+          path: web/public/models
+          key: models-${{ hashFiles('web/scripts/fetch-model.mjs') }}
       - run: npm ci
+      - run: npm run check-models
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

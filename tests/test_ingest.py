@@ -70,7 +70,9 @@ def test_parse_observations_extracts_the_true_clinical_date_not_validation_date(
     entries = parse_observations(cleaned, source_document="test.pdf")
 
     suivi = next(e for e in entries if e.type_label == "psychiatrique de suivi")
-    assert suivi.date == date(2024, 3, 15)  # title date, not the 18/03/2024 validation date
+    assert suivi.date == date(
+        2024, 3, 15
+    )  # title date, not the 18/03/2024 validation date
     assert suivi.author == "ALPHA Bruno"
     assert suivi.fonction is None  # auto-validated, no fonction on the status line
     assert "se poursuivre normalement" in suivi.body

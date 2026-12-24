@@ -21,9 +21,12 @@ export const PADDLE_INSTALLED = existsSync(resolve(PADDLE_DIR, "PP-OCRv6_rec_sma
 /** PaddleOCR on onnxruntime-node, with the models `npm install` fetched. */
 export async function loadPaddle(): Promise<PaddleModels> {
   const rec = readFileSync(resolve(PADDLE_DIR, "PP-OCRv6_rec_small.onnx"));
+  // By default each session starts one thread per core; next to the other test
+  // files they fight for the CPU and one scan took over a minute.
+  const options = { intraOpNumThreads: 2 };
   return {
-    det: await ort.InferenceSession.create(resolve(PADDLE_DIR, "PP-OCRv6_det_small.onnx")),
-    rec: await ort.InferenceSession.create(rec),
+    det: await ort.InferenceSession.create(resolve(PADDLE_DIR, "PP-OCRv6_det_small.onnx"), options),
+    rec: await ort.InferenceSession.create(rec, options),
     chars: charsFromOnnx(new Uint8Array(rec)),
     Tensor: ort.Tensor,
   };

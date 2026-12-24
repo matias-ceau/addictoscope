@@ -9,5 +9,8 @@ export default defineConfig({
   worker: { format: "es" },
   build: { target: "es2022" },
   optimizeDeps: { exclude: ["mupdf"] },
-  test: { include: ["tests/**/*.test.ts"], testTimeout: 120_000 },
+  // Hooks as well as tests: pipeline.test.ts reads, redacts and reads each
+  // document again in beforeAll. Two OCR passes over a scan take about 5 s on
+  // an idle machine, and more than Vitest's default 10 s on a busy one.
+  test: { include: ["tests/**/*.test.ts"], testTimeout: 120_000, hookTimeout: 120_000 },
 });

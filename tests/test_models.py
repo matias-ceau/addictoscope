@@ -28,7 +28,10 @@ def test_timeline_holds_a_relapse_interval_and_a_loss_of_control_marker():
         loss_of_control_markers=[marker],
     )
 
-    assert timeline.events[0].end_date - timeline.events[0].start_date == relapse.end_date - relapse.start_date
+    assert (
+        timeline.events[0].end_date - timeline.events[0].start_date
+        == relapse.end_date - relapse.start_date
+    )
     assert timeline.loss_of_control_markers[0].event_id == relapse.id
 
 

@@ -79,8 +79,8 @@ test("analyse a verified document into a frise, sending nothing identifying", as
   await expect(page.getByText("Document pseudonymisé et vérifié")).toBeVisible({ timeout: 60_000 });
 
   await page.getByRole("button", { name: "Analyser le dossier" }).click();
-  await expect(page.getByText("Frise chronologique")).toBeVisible({ timeout: 60_000 });
-  await expect(page.getByText("3 observations · 4 événements")).toHaveCount(0); // panel hidden behind frise view is fine
+  await expect(page.getByText("Frise chronologique", { exact: true })).toBeVisible({ timeout: 60_000 });
+  await expect(page.getByText("3 observations · 4 événements")).toBeVisible(); // the summary stays in the panel beside the frise
   await expect(page.locator(".frise .event")).toHaveCount(4);
   await page.screenshot({ path: "test-results/frise.png" });
 

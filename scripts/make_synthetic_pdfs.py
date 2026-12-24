@@ -12,6 +12,7 @@ check that each one is gone after redaction.
 
     uv run python scripts/make_synthetic_pdfs.py
 """
+
 from __future__ import annotations
 
 import json
@@ -61,7 +62,11 @@ def header_box(c: Canvas, page: int, total: int) -> float:
     c.drawString(38, top - 25, "4, allée des Platanes - 33170 GRADIGNAN")
     c.drawString(38, top - 36, "Tel. 05.00.00.00.00   Finess 33 0 99999 9")
     c.setFont("Helvetica-Bold", 9)
-    c.drawString(300, top - 14, f"{PATIENT['nom']} {PATIENT['prenom'].upper()}   Admission A123456789")
+    c.drawString(
+        300,
+        top - 14,
+        f"{PATIENT['nom']} {PATIENT['prenom'].upper()}   Admission A123456789",
+    )
     c.setFont("Helvetica", 8)
     c.drawString(300, top - 25, f"Né(e) le {PATIENT['naissance']} (46 ans)")
     c.drawString(300, top - 36, f"IPP {PATIENT['ipp']}   UFH 4321 - CSAPA")
@@ -76,7 +81,13 @@ def header_box(c: Canvas, page: int, total: int) -> float:
 
 def write_lines(c: Canvas, y: float, lines: list[tuple[str, str]]) -> float:
     for font, text in lines:
-        c.setFont(*{"b": ("Helvetica-Bold", 10), "i": ("Helvetica-Oblique", 8), "r": ("Helvetica", 9.5)}[font])
+        c.setFont(
+            *{
+                "b": ("Helvetica-Bold", 10),
+                "i": ("Helvetica-Oblique", 8),
+                "r": ("Helvetica", 9.5),
+            }[font]
+        )
         c.drawString(40, y, text)
         y -= 13
     return y
@@ -88,8 +99,14 @@ def csapa_historique(path: Path) -> None:
         ("b", "Observation psychiatrique de suivi du 02/04/2024 (Urgence : Bas)"),
         ("i", f"Validé par {SOIGNANTS[0]} - Psychiatre le 03/04/2024 à 09:15"),
         ("r", "Observations :"),
-        ("r", f"Mme {p['nom']} revient en consultation accompagnée de son frère {PROCHES[1]}."),
-        ("r", "Consommation d'alcool estimée à 8 UID/j, en baisse depuis le sevrage de février."),
+        (
+            "r",
+            f"Mme {p['nom']} revient en consultation accompagnée de son frère {PROCHES[1]}.",
+        ),
+        (
+            "r",
+            "Consommation d'alcool estimée à 8 UID/j, en baisse depuis le sevrage de février.",
+        ),
         ("r", "Craving modéré en fin de journée, pas d'idées suicidaires scénarisées."),
         ("r", f"Joignable au {p['tel']} ou par mail {p['email']}."),
         ("r", "Poursuite de l'acamprosate 333 mg 2-2-2. Reconsulter dans 3 semaines."),
@@ -97,21 +114,39 @@ def csapa_historique(path: Path) -> None:
         ("b", "Observation IDE du 15/04/2024 (Urgence : Bas)"),
         ("i", "Validé automatiquement le 16/04/2024 à 06:00 par LEROY Anne"),
         ("r", "Observations :"),
-        ("r", "Entretien infirmier. Patiente décrit une rechute le week-end du 13/04 après une"),
-        ("r", "dispute avec sa mère Mme MARCHAND Odette. Alcoolémie à l'arrivée : 0,0 g/L."),
-        ("r", "La patiente souhaite reprendre contact avec l'assistante sociale pour son dossier"),
+        (
+            "r",
+            "Entretien infirmier. Patiente décrit une rechute le week-end du 13/04 après une",
+        ),
+        (
+            "r",
+            "dispute avec sa mère Mme MARCHAND Odette. Alcoolémie à l'arrivée : 0,0 g/L.",
+        ),
+        (
+            "r",
+            "La patiente souhaite reprendre contact avec l'assistante sociale pour son dossier",
+        ),
         ("r", f"de logement (numéro de sécurité sociale {p['nir']}). Elle évoque une"),
     ]
     page2 = [
-        ("r", "situation financière difficile et des dettes auprès de son ancien bailleur."),
+        (
+            "r",
+            "situation financière difficile et des dettes auprès de son ancien bailleur.",
+        ),
         ("r", "Conclusions :"),
         ("r", "Orientation vers l'AS. Prochain RDV IDE le 29/04."),
         ("r", ""),
         ("b", "Observation psychiatrique de suivi du 06/05/2024 (Urgence : Bas)"),
-        ("i", f"Dernière modification le 06/05/2024 à 17:40 par {SOIGNANTS[2]} - Psychiatre"),
+        (
+            "i",
+            f"Dernière modification le 06/05/2024 à 17:40 par {SOIGNANTS[2]} - Psychiatre",
+        ),
         ("r", "Observations :"),
         ("r", "Abstinence depuis 3 semaines confirmée par CDT normale."),
-        ("r", f"Le Dr DURAND a été informé. Mme {p['prenom']} {p['nom']} reprend le travail à mi-temps."),
+        (
+            "r",
+            f"Le Dr DURAND a été informé. Mme {p['prenom']} {p['nom']} reprend le travail à mi-temps.",
+        ),
         ("r", "Pas de craving rapporté. Sommeil amélioré."),
     ]
     c = Canvas(str(path), pagesize=A4)
@@ -123,8 +158,20 @@ def csapa_historique(path: Path) -> None:
         c.showPage()
     c.save()
     GROUND_TRUTH[path.name] = [
-        p["nom"], p["prenom"], p["naissance"], p["ipp"], p["nir"], p["tel"], p["email"],
-        p["adresse"], "DURAND", "LEROY", "FAURE", "Odette", "Thomas", "A123456789",
+        p["nom"],
+        p["prenom"],
+        p["naissance"],
+        p["ipp"],
+        p["nir"],
+        p["tel"],
+        p["email"],
+        p["adresse"],
+        "DURAND",
+        "LEROY",
+        "FAURE",
+        "Odette",
+        "Thomas",
+        "A123456789",
     ]
 
 
@@ -135,7 +182,9 @@ def courrier_scanne(path: Path) -> None:
         text_pdf = Path(tmp) / "letter.pdf"
         c = Canvas(str(text_pdf), pagesize=A4)
         c.setFont("Helvetica-Bold", 12)
-        c.drawString(50, H - 60, "Clinique Fictive Saint-Exupéry - Service d'addictologie")
+        c.drawString(
+            50, H - 60, "Clinique Fictive Saint-Exupéry - Service d'addictologie"
+        )
         c.setFont("Helvetica", 11)
         lines = [
             "Bordeaux, le 21/02/2024",
@@ -156,12 +205,29 @@ def courrier_scanne(path: Path) -> None:
             y -= 18
         c.save()
         png_prefix = Path(tmp) / "page"
-        subprocess.run(["pdftoppm", "-r", "150", "-png", "-singlefile", str(text_pdf), str(png_prefix)], check=True)
+        subprocess.run(
+            [
+                "pdftoppm",
+                "-r",
+                "150",
+                "-png",
+                "-singlefile",
+                str(text_pdf),
+                str(png_prefix),
+            ],
+            check=True,
+        )
         out = Canvas(str(path), pagesize=A4)
         out.drawImage(ImageReader(str(png_prefix) + ".png"), 0, 0, W, H)
         out.showPage()
         out.save()
-    GROUND_TRUTH[path.name] = [p["nom"], p["prenom"], p["naissance"], p["adresse"], "BERTIN"]
+    GROUND_TRUTH[path.name] = [
+        p["nom"],
+        p["prenom"],
+        p["naissance"],
+        p["adresse"],
+        "BERTIN",
+    ]
 
 
 def autre_hopital(path: Path) -> None:
@@ -196,7 +262,15 @@ def autre_hopital(path: Path) -> None:
         c.drawString(40, y, line)
         y -= 14
     c.save()
-    GROUND_TRUTH[path.name] = [p["nom"], p["prenom"], p["naissance"], "D-2024-77812", "GARNIER", "ROUSSEL", "Julien"]
+    GROUND_TRUTH[path.name] = [
+        p["nom"],
+        p["prenom"],
+        p["naissance"],
+        "D-2024-77812",
+        "GARNIER",
+        "ROUSSEL",
+        "Julien",
+    ]
 
 
 def main() -> int:
@@ -204,7 +278,9 @@ def main() -> int:
     csapa_historique(OUT_DIR / "synthetique-historique-csapa.pdf")
     courrier_scanne(OUT_DIR / "synthetique-courrier-scanne.pdf")
     autre_hopital(OUT_DIR / "synthetique-autre-hopital.pdf")
-    (OUT_DIR / "ground_truth.json").write_text(json.dumps(GROUND_TRUTH, ensure_ascii=False, indent=2) + "\n")
+    (OUT_DIR / "ground_truth.json").write_text(
+        json.dumps(GROUND_TRUTH, ensure_ascii=False, indent=2) + "\n"
+    )
     print(f"wrote {len(GROUND_TRUTH)} PDFs to {OUT_DIR}", file=sys.stderr)
     return 0
 

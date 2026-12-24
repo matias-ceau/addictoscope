@@ -567,6 +567,8 @@ button.verdict.fix[aria-pressed="true"] { background: var(--text); border-color:
 /* A finger on a page scrolls it; a frame is drawn by touch only once asked for. */
 .page { touch-action: pan-x pan-y pinch-zoom; }
 .page.drawing { touch-action: none; cursor: crosshair; }
+/* A frame asked for may start on a highlight: it is drawn, not toggled. */
+.page.drawing .box { pointer-events: none; }
 .draw-toggle.on { background: var(--accent); border-color: var(--accent); color: white; }
 @media (hover: none) { .hint-mouse { display: none; } .page.editable:not(.drawing) { cursor: auto; } }
 
