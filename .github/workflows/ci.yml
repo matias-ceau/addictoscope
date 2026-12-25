@@ -40,6 +40,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
+      # First, and without any dependency: the evaluation set must not move.
+      - run: python3 scripts/check_frozen_set.py
       - run: uv sync --locked
       - run: uv run ruff check
       - run: uv run ruff format --check

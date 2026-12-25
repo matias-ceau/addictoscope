@@ -6,7 +6,8 @@ mesurer la pseudonymisation sur des textes que ses règles n'ont jamais vus.
 
 **Ces fichiers ne changent plus.** Une erreur dans la vérité se corrige dans une
 PR qui la signale. Une règle de masquage ne se met pas au point sur ces
-documents : le score perdrait son sens.
+documents : le score perdrait son sens. `SHA256SUMS` garde l'empreinte de chaque
+fichier et la CI échoue si l'un d'eux change (`scripts/check_frozen_set.py`).
 
 | Document | Format |
 |---|---|

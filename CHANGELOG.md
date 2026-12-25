@@ -3,6 +3,18 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) ;
 versions selon [SemVer](https://semver.org/lang/fr/).
 
+## [Non publié]
+
+### Ajouté
+
+- Jeu figé de dix documents fictifs (`data/anonymized/jeu-fige`), écrits sans
+  connaître les règles de masquage : 212 mentions sur 273 masquées (77,6 %),
+  16 masques à tort sur 198. La CI échoue si un de ses fichiers change.
+
+### Défaut connu
+
+- Un scan perd l'image de ses pages quand deux d'entre elles portent un masque.
+
 ## [0.1.0] - 2026-12-24
 
 Première version publiée.
