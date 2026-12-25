@@ -17,6 +17,11 @@ Ce sont des valeurs inventées, pas des informations de patients : le fichier
 peut donc rester dans le dépôt public. Il est régénéré par
 `scripts/make_synthetic_pdfs.py` ; ne jamais y ajouter un identifiant réel.
 
+## `jeu-fige/`
+
+Dix documents figés, écrits sans connaître les règles de masquage, avec leur
+propre vérité : voir [`jeu-fige/README.md`](jeu-fige/README.md).
+
 ## Autres fichiers
 
 - `synthetique-*` : documents d'exemple (PDF, Word, texte) à un seul patient fictif.

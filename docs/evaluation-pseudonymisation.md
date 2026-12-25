@@ -1,22 +1,71 @@
 # Évaluation de la pseudonymisation locale
 
-Mesure du 24/12/2026, version 0.1.0. Tout est **fictif** : documents, noms et
+Mesure du 25/12/2026, règles de la version 0.1.0. Tout est **fictif** : documents, noms et
 numéros. Détail complet, régénérable :
 [`data/processed/pseudonymisation/rapport.md`](../data/processed/pseudonymisation/rapport.md).
 
 ## En bref
 
+- **Sur dix documents figés, écrits sans connaître les règles** : 212 mentions
+  sur 273 masquées (**77,6 %**), et 16 masques à tort sur 198 (8,0 %). C'est le
+  meilleur indice de ce que l'outil fait d'un document nouveau.
 - **Sur les documents qui ont servi à corriger les règles** : 681 identifiants
   plantés sur 682 retirés (99,8 %). Ce chiffre dit que rien n'a régressé. Il
   ne dit pas ce que l'outil ferait sur un document nouveau.
 - **Avec les règles d'avant l'arrivée des six dossiers longs**, donc non
   corrigées sur eux : 303 sur 311 (97,4 %) ; 73,7 % seulement pour les
-  adresses. C'est le meilleur indice disponible de ce qui échappe à une
-  première rencontre.
-- **Masques posés à tort** : 78 sur 4 357 (1,7 %).
+  adresses.
+- **Masques posés à tort** sur ces mêmes anciens documents : 78 sur 4 357 (1,7 %).
 - La relecture humaine reste obligatoire.
 
-## Méthode
+## Jeu figé
+
+[`data/anonymized/jeu-fige`](../data/anonymized/jeu-fige/README.md) : dix
+documents, dont quatre scans, commités avant la première mesure et avant toute
+lecture des règles. Ils visent les cas difficiles : adresses sans numéro ni
+rue, employeurs, associations, prénoms rares, maladies et tests portant un nom.
+
+| | Règles seules | Règles + modèle local |
+|---|---|---|
+| Mentions masquées | 168/273 (61,5 %) | **212/273 (77,6 %)** |
+| Sans communes, employeurs, associations ni surnoms | 156/231 (67,5 %) | 196/231 (84,8 %) |
+| Masques à tort | 5/161 (3,1 %) | 16/198 (8,0 %) |
+| Passages cliniques touchés par un masque | 2/170 (1,1 %) | 10/170 (5,8 %) |
+
+Avec le modèle local, par type : téléphones 20/20, e-mails 6/6, NIR 4/4, noms
+75/79, prénoms 79/86, communes 12/18, numéros de dossier 3/7, dates de
+naissance 5/10, **adresses 0/15, employeurs 0/12, associations 0/7**.
+
+Ce qui échappe :
+
+- **adresses** : aucune n'est entièrement couverte ; quelques-unes le sont en
+  partie (« maison éclusière n° [ADRESSE] ») ;
+- **dates de naissance** en toutes lettres (« 3 mai 2009 »), seules entre
+  parenthèses, ou séparées de leur étiquette ;
+- **employeurs, écoles et associations** : jamais cherchés ;
+- **communes sans code postal** : l'application les propose à la relecture mais
+  ne les masque pas d'office. Elles comptent ici comme des oublis ;
+- **noms et prénoms sans indice** autour : « Loup », « Océan TREMBLAY »,
+  « Dr LE DÛ » en signature, « DE LA » devant un nom masqué.
+
+Masqué à tort : surtout des éponymes pris pour des personnes par le modèle
+local (Gayet-Wernicke, Korsakoff, Mallory-Weiss, Grober et Buschke), et
+« première boisson » parce que le médecin s'appelle Boisson.
+
+**Défaut découvert : un scan de plusieurs pages peut sortir vide.** Quand deux
+pages d'un même scan portent un masque, les images des deux pages disparaissent
+du PDF produit (`redactPdf`, `web/src/core/pdf.ts`). Rien ne fuit, mais tout le
+contenu clinique du formulaire 03 est perdu (11 passages sur 11). L'ancien jeu
+n'avait qu'un scan, d'une seule page. Le défaut n'est pas corrigé ici, pour
+mesurer la version 0.1.0 telle quelle.
+
+La notation diffère sur deux points des anciens documents : chaque mention est
+notée à sa place par alignement avec le texte annoté, même mal lue par l'OCR ;
+et les masques à tort sont comptés sans jugement à la main. Comparer les
+« occurrences » d'un jeu à l'autre, pas les « identifiants retirés ». **Ne pas
+corriger les règles sur ces dix documents.**
+
+## Méthode sur les anciens documents
 
 32 documents (204 pages) : les 5 documents d'exemple et les 27 documents des
 20 dossiers fictifs. `data/anonymized/ground_truth.json` liste les identifiants
@@ -107,7 +156,9 @@ mesure.
 ## Limites
 
 - **Données synthétiques, petit échantillon.** Vingt dossiers inventés, quelques
-  mises en page, un seul document scanné, quatre NIR, six e-mails. Un 4/4 ne
+  mises en page, un seul document scanné, quatre NIR, six e-mails. Le jeu figé
+  ajoute dix documents et quatre scans, fabriqués eux aussi, et volontairement
+  difficiles : ce n'est pas un échantillon de la pratique. Un 4/4 ne
   permet pas de conclure sur le NIR en général.
 - **Les règles ont été écrites et corrigées sur ces documents**, et les tests
   exigent ce résultat (`web/tests/pipeline.test.ts`). Même la mesure « à la
@@ -119,7 +170,7 @@ mesure.
   rares, métier ou entourage peuvent suffire à reconnaître quelqu'un.
 - **Mesure sous Node**, pas dans le navigateur : même code et même modèle, mais
   un autre moteur d'exécution pour le modèle local.
-- Manuscrit et images collées dans une page de texte : non évalués.
+- Le « manuscrit » du formulaire 03 est une police régulière. Vraie écriture et images collées dans une page de texte : non évalués.
 
 Ces chiffres **ne démontrent pas une conformité au RGPD** et ne remplacent ni
 la relecture humaine, ni l'avis du DPO

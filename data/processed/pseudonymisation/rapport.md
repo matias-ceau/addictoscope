@@ -8,19 +8,25 @@ Généré par `web/scripts/eval-pseudonymisation.ts`. Lecture et limites : `docs
 
 « Retirés » : l'identifiant n'est plus lisible nulle part dans le document masqué. « Occurrences » : mentions entièrement couvertes par un masque.
 
-| Type | Retirés, règles seules | Retirés, règles + modèle local | Occurrences, règles seules | Occurrences, règles + modèle local |
-|---|---|---|---|---|
-| Nom de famille | 262/262 (100,0 %) | 262/262 (100,0 %) | 1836/1836 (100,0 %) | 1836/1836 (100,0 %) |
-| Prénom | 254/254 (100,0 %) | 254/254 (100,0 %) | 1582/1582 (100,0 %) | 1582/1582 (100,0 %) |
-| Date de naissance | 32/32 (100,0 %) | 32/32 (100,0 %) | 215/215 (100,0 %) | 215/215 (100,0 %) |
-| IPP | 23/23 (100,0 %) | 23/23 (100,0 %) | 195/195 (100,0 %) | 195/195 (100,0 %) |
-| NIR | 4/4 (100,0 %) | 4/4 (100,0 %) | 4/4 (100,0 %) | 4/4 (100,0 %) |
-| N° de dossier ou de séjour | 25/25 (100,0 %) | 25/25 (100,0 %) | 197/197 (100,0 %) | 197/197 (100,0 %) |
-| Téléphone | 35/35 (100,0 %) | 35/35 (100,0 %) | 37/37 (100,0 %) | 37/37 (100,0 %) |
-| E-mail | 6/6 (100,0 %) | 6/6 (100,0 %) | 6/6 (100,0 %) | 6/6 (100,0 %) |
-| Adresse | 40/40 (100,0 %) | 40/40 (100,0 %) | 132/132 (100,0 %) | 132/132 (100,0 %) |
-| Autre (employeur) | 0/1 (0,0 %) | 0/1 (0,0 %) | 0/2 (0,0 %) | 0/2 (0,0 %) |
-| Total | 681/682 (99,8 %) | 681/682 (99,8 %) | 4204/4206 (99,9 %) | 4204/4206 (99,9 %) |
+« Jeu figé » : dix autres documents, écrits sans connaître les règles et jamais utilisés pour les corriger (règles + modèle local). Détail plus bas.
+
+| Type | Retirés, règles seules | Retirés, règles + modèle local | Occurrences, règles seules | Occurrences, règles + modèle local | Occurrences, jeu figé |
+|---|---|---|---|---|---|
+| Nom de famille | 262/262 (100,0 %) | 262/262 (100,0 %) | 1836/1836 (100,0 %) | 1836/1836 (100,0 %) | 75/79 (94,9 %) |
+| Prénom | 254/254 (100,0 %) | 254/254 (100,0 %) | 1582/1582 (100,0 %) | 1582/1582 (100,0 %) | 79/86 (91,8 %) |
+| Date de naissance | 32/32 (100,0 %) | 32/32 (100,0 %) | 215/215 (100,0 %) | 215/215 (100,0 %) | 5/10 (50,0 %) |
+| IPP | 23/23 (100,0 %) | 23/23 (100,0 %) | 195/195 (100,0 %) | 195/195 (100,0 %) | 1/1 (100,0 %) |
+| NIR | 4/4 (100,0 %) | 4/4 (100,0 %) | 4/4 (100,0 %) | 4/4 (100,0 %) | 4/4 (100,0 %) |
+| N° de dossier ou de séjour | 25/25 (100,0 %) | 25/25 (100,0 %) | 197/197 (100,0 %) | 197/197 (100,0 %) | 3/7 (42,8 %) |
+| N° professionnel (RPPS, ADELI) | – | – | – | – | 3/3 (100,0 %) |
+| Téléphone | 35/35 (100,0 %) | 35/35 (100,0 %) | 37/37 (100,0 %) | 37/37 (100,0 %) | 20/20 (100,0 %) |
+| E-mail | 6/6 (100,0 %) | 6/6 (100,0 %) | 6/6 (100,0 %) | 6/6 (100,0 %) | 6/6 (100,0 %) |
+| Adresse | 40/40 (100,0 %) | 40/40 (100,0 %) | 132/132 (100,0 %) | 132/132 (100,0 %) | 0/15 (0,0 %) |
+| Commune | – | – | – | – | 12/18 (66,6 %) |
+| Autre (employeur) | 0/1 (0,0 %) | 0/1 (0,0 %) | 0/2 (0,0 %) | 0/2 (0,0 %) | 0/12 (0,0 %) |
+| Association | – | – | – | – | 0/7 (0,0 %) |
+| Surnom ou plaque | – | – | – | – | 4/5 (80,0 %) |
+| Total | 681/682 (99,8 %) | 681/682 (99,8 %) | 4204/4206 (99,9 %) | 4204/4206 (99,9 %) | 212/273 (77,6 %) |
 
 ## Oublis, règles seules
 
@@ -161,6 +167,106 @@ Liste (règles + modèle local) :
 |  | VILLE | 33600 PESSAC | 1 | 1 | 8451236 Adresse 7 impasse des Mésanges, 33600 PESSAC Téléphone 07 81 22 45 90 Cons |
 |  | VILLE | 33450 IZON | 1 | 1 | 063 412 21, demeurant 3 chemin du Port, 33450 IZON. Ancien chauffeur poids lourd |
 |  | VILLE | 33380 BIGANOS | 1 | 1 | née le 09/04/1977, 15 rue de la Forge, 33380 BIGANOS. Tél : 06 72 09 84 16. |
+
+## Jeu figé
+
+10 documents (`data/anonymized/jeu-fige`), 15 pages, dont 4 scans. Chaque mention est notée à sa place, même mal lue par l'OCR. « Retirés » est ici plus strict que ci-dessus : toutes les mentions de l'identifiant sont entièrement couvertes. « À tort » : le masque couvre un mot qui n'est ni un identifiant ni une structure de soins, sans jugement à la main.
+
+| | Règles seules | Règles + modèle local |
+|---|---|---|
+| Occurrences masquées | 168/273 (61,5 %) | 212/273 (77,6 %) |
+| Identifiants retirés | 129/218 (59,1 %) | 158/218 (72,4 %) |
+| Occurrences, sans communes, employeurs, associations ni surnoms | 156/231 (67,5 %) | 196/231 (84,8 %) |
+| Masques à tort | 5/161 (3,1 %) | 16/198 (8,0 %) |
+| Passages cliniques touchés par un masque | 2/170 (1,1 %) | 10/170 (5,8 %) |
+| Passages cliniques perdus sans être masqués | 11/170 (6,4 %) | 11/170 (6,4 %) |
+| Mentions non localisées dans le texte lu | 0 | 0 |
+
+### Oublis (règles + modèle local)
+
+- `01-lettre-liaison-elsa.pdf` : Cabinet de l'Ancienne Forge, 2 bis venelle du Puits-qui-Chante (Adresse), 1/1 — reste « Cabinet de Ancienne Forge bis venelle du Puits qui Chante »
+- `01-lettre-liaison-elsa.pdf` : maison éclusière n° 61, chemin de halage (Adresse), 1/1 — reste « maison éclusière »
+- `01-lettre-liaison-elsa.pdf` : Ludivine (Prénom), 1/1 — reste « Ludivine »
+- `01-lettre-liaison-elsa.pdf` : Tonnellerie Obrist et Fils (Autre (employeur)), 1/1 — reste « Tonnellerie Obrist et Fils »
+- `01-lettre-liaison-elsa.pdf` : Harmonie des Cuivres-Bleus (Association), 1/1 — reste « Harmonie des Cuivres Bleus »
+- `01-lettre-liaison-elsa.pdf` : Gustave (Prénom), 1/1 — reste « Gustave »
+- `02-fax-relais-methadone.pdf` : LE DÛ (Nom de famille), 1/2 — reste « LE DÛ »
+- `02-fax-relais-methadone.pdf` : Lannilis (Commune), 1/1 — reste « Lannilis »
+- `02-fax-relais-methadone.pdf` : roulotte bleue, lieu-dit Toul ar Groaz (Adresse), 1/1 — reste « roulotte bleue lieu dit Toul ar Groaz »
+- `02-fax-relais-methadone.pdf` : conserverie Bro Leon Algues (Autre (employeur)), 1/1 — reste « conserverie Bro Algues »
+- `03-demande-admission-smra.pdf` : Bât. Les Flamboyants, esc. 4, appt 1207 (Adresse), 1/1 — reste « Bât Les Flamboyants esc appt 1207 »
+- `03-demande-admission-smra.pdf` : Blanchisserie Lys-Azur (Autre (employeur)), 1/1 — reste « Blanchisserie Lys Azur »
+- `03-demande-admission-smra.pdf` : Amicale des Cheveux d'Argent (Association), 1/1 — reste « Amicale des Cheveux Argent »
+- `04-passage-urgences-gbl.pdf` : DE LA MORANDAIS (Nom de famille), 1/2 — reste « DE LA »
+- `04-passage-urgences-gbl.pdf` : Loup (Prénom), 1/1 — reste « Loup »
+- `04-passage-urgences-gbl.pdf` : U25-0098812 (N° de dossier ou de séjour), 1/1 — reste « U25 0098812 »
+- `04-passage-urgences-gbl.pdf` : péniche Alphonsine II, quai des Mariniers-Perdus, ponton 7 (Adresse), 1/1 — reste « péniche Alphonsine Il quai des Mariniers Perdus ponton »
+- `04-passage-urgences-gbl.pdf` : Kelig (Prénom), 1/1 — reste « Kelig »
+- `04-passage-urgences-gbl.pdf` : FROMENT (Nom de famille), 1/1 — reste « FROMENT »
+- `04-passage-urgences-gbl.pdf` : Désiré (Prénom), 2/2 — reste « Désiré »
+- `04-passage-urgences-gbl.pdf` : 3e étage gauche, 19 passage des Trois-Bobines (Adresse), 1/1 — reste « 3e étage gauche 19 passage des Trois Bobines »
+- `04-passage-urgences-gbl.pdf` : agence Papier-Carbone (Autre (employeur)), 1/1 — reste « agence Papier Carbone »
+- `04-passage-urgences-gbl.pdf` : Océan (Prénom), 1/1 — reste « Océan »
+- `04-passage-urgences-gbl.pdf` : TREMBLAY (Nom de famille), 1/1 — reste « TREMBLAY »
+- `05-tabacologie-grossesse.pdf` : 9 avril 1996 (Date de naissance), 1/1 — reste « avril 1996 »
+- `05-tabacologie-grossesse.pdf` : VS/2025/03318 (N° de dossier ou de séjour), 1/1 — reste « VS 2025 03318 »
+- `05-tabacologie-grossesse.pdf` : Résidence universitaire Les Hêtres Pourpres, ch. 312 (Adresse), 1/1 — reste « Résidence universitaire Les Hêtres Pourpres ch 312 »
+- `05-tabacologie-grossesse.pdf` : Les Ongles de Zerbinette (Autre (employeur)), 1/1 — reste « Les Ongles de Zerbinette »
+- `06-rapport-social.docx` : 11/01/1974 (Date de naissance), 1/1 — reste « 11 01 1974 »
+- `06-rapport-social.docx` : Tournon-d'Agenais (Commune), 1/1 — reste « Tournon Agenais »
+- `06-rapport-social.docx` : 4471902 K (N° de dossier ou de séjour), 1/1 — reste « 4471902 »
+- `06-rapport-social.docx` : CCAS, boîte 118 (Adresse), 1/1 — reste « CCAS boîte 118 »
+- `06-rapport-social.docx` : Camping des Trois Sources, emplacement 48 (Adresse), 1/1 — reste « Camping des Trois Sources emplacement 48 »
+- `06-rapport-social.docx` : Trafic blanc GX-000-ZZ (Surnom ou plaque), 1/1 — reste « Trafic GX 000 ZZ »
+- `06-rapport-social.docx` : Pruneaux Lamothe-Serres (Autre (employeur)), 1/1 — reste « Pruneaux Lamothe Serres »
+- `06-rapport-social.docx` : Relais du Pont-Vieux (Autre (employeur)), 1/1 — reste « Relais du Pont Vieux »
+- `06-rapport-social.docx` : Libos (Commune), 1/1 — reste « Libos »
+- `06-rapport-social.docx` : atelier Les Potagers du Moulin-Brûlé (Association), 1/1 — reste « atelier Les Potagers du Moulin Brûlé »
+- `06-rapport-social.docx` : Penne (Commune), 1/1 — reste « Penne »
+- `06-rapport-social.docx` : garage du Cabri Bleu (Autre (employeur)), 1/1 — reste « garage du Cabri Bleu »
+- `06-rapport-social.docx` : Boule dorée des Trois Sources (Association), 1/1 — reste « Boule dorée des Trois Sources »
+- `07-transmissions-caarud.txt` : sous l'auvent du Lavomatic rue du Vieux-Pressoir (Adresse), 1/1 — reste « sous auvent du Lavomatic rue du Vieux Pressoir »
+- `07-transmissions-caarud.txt` : Les Veilleurs du Faubourg (Association), 1/1 — reste « Les Veilleurs du Faubourg »
+- `07-transmissions-caarud.txt` : Montluçon (Commune), 1/1 — reste « Montluçon »
+- `07-transmissions-caarud.txt` : 05.06.1993 (Date de naissance), 1/1 — reste « 05 06 1993 »
+- `07-transmissions-caarud.txt` : La Grange-aux-Loups, route de Chamblet km 4 (Adresse), 1/1 — reste « La Grange aux Loups route de Chamblet km »
+- `07-transmissions-caarud.txt` : Couverture Desmoulins et Neveu (Autre (employeur)), 1/1 — reste « Couverture Desmoulins et Neveu »
+- `08-bilan-neuropsychologique.pdf` : villa Mon Repos, Le Haut-Mesnil (Adresse), 1/1 — reste « villa Mon Repos Le Haut Mesnil »
+- `08-bilan-neuropsychologique.pdf` : collège des Trois-Pommiers (Autre (employeur)), 1/1 — reste « collège des Trois Pommiers »
+- `08-bilan-neuropsychologique.pdf` : La Plume et le Bocage (Association), 1/1 — reste « La Plume et le Bocage »
+- `09-courriels-medecin-traitant.txt` : 19/08/1986 (Date de naissance), 1/1 — reste « 19 08 1986 »
+- `09-courriels-medecin-traitant.txt` : au-dessus de l'ancienne poste, 1 place du Kiosque (Adresse), 1/1 — reste « au dessus de ancienne poste »
+- `09-courriels-medecin-traitant.txt` : Grain-d'Or Livraisons (Autre (employeur)), 1/1 — reste « Grain Or Livraisons »
+- `09-courriels-medecin-traitant.txt` : 12 ter montée des Olivettes (Adresse), 1/1 — reste « 12 ter montée des Olivettes »
+- `09-courriels-medecin-traitant.txt` : GH-0086-19-K (N° de dossier ou de séjour), 1/1 — reste « GH 0086 19 »
+- `10-synthese-cjc-adolescente.docx` : 3 mai 2009 (Date de naissance), 1/1 — reste « mai 2009 »
+- `10-synthese-cjc-adolescente.docx` : Lot. Les Genêts n° 14, chemin de Fontfroide (Adresse), 1/1 — reste « Lot Les Genêts »
+- `10-synthese-cjc-adolescente.docx` : lycée agricole de la Combe-Noire (Autre (employeur)), 1/1 — reste « lycée agricole de la Combe Noire »
+- `10-synthese-cjc-adolescente.docx` : Cournon (Commune), 1/1 — reste « Cournon »
+- `10-synthese-cjc-adolescente.docx` : Cercle d'épée des Volcans d'Auzon (Association), 1/1 — reste « Cercle épée des Volcans Auzon »
+
+### Masques à tort (règles + modèle local)
+
+- `01-lettre-liaison-elsa.pdf` : boisson (SOIGNANT, propagation) — « itre de vin blanc et 4 pastis, première boisson dès 7 h, tremblements matinau »
+- `01-lettre-liaison-elsa.pdf` : Gayet Wernicke (PERSONNE, ner) — « rter le diagnostic d'encéphalopathie de Gayet-Wernicke. Alcoolémie 2,1 g/L. Scanner »
+- `01-lettre-liaison-elsa.pdf` : Mallory Weiss (PERSONNE, ner) — « agiennes de grade I, pas de syndrome de Mallory-Weiss. Un avis hépatologique a été »
+- `01-lettre-liaison-elsa.pdf` : Korsakoff (PERSONNE, ner) — « s d'argument formel pour un syndrome de Korsakoff, à réévaluer après 6 semaines »
+- `03-demande-admission-smra.pdf` : Nom (PATIENT, name) — « emplir par le médecin adresseur Patient Nom de naissance MODESTE Nom d'us »
+- `03-demande-admission-smra.pdf` : Nom (PATIENT, propagation) — « esseur Patient Nom de naissance MODESTE Nom d'usage VANDENBUSSCHE Prénom »
+- `06-rapport-social.docx` : Noël (PERSONNE, name) — « Penne. Il n'a pas revu sa fille depuis Noël. Santé Trouble de l'usage de »
+- `08-bilan-neuropsychologique.pdf` : Korsakoff (PERSONNE, ner) — « mande s'il faut craindre un syndrome de Korsakoff débutant ou une maladie d'Alz »
+- `08-bilan-neuropsychologique.pdf` : Verlaine (PERSONNE, ner) — « on cherche ses clefs", dit-elle, citant Verlaine et Marguerite Duras pour mont »
+- `08-bilan-neuropsychologique.pdf` : Marguerite Duras (PERSONNE, ner) — « es clefs", dit-elle, citant Verlaine et Marguerite Duras pour montrer que "les vieux s »
+- `08-bilan-neuropsychologique.pdf` : Grober (PERSONNE, ner) — « A 23/30 limite BEARNI 15/30 déficitaire Grober et Buschke, rappel libre tota »
+- `08-bilan-neuropsychologique.pdf` : Buschke (PERSONNE, ner) — « mite BEARNI 15/30 déficitaire Grober et Buschke, rappel libre total 21/48 déf »
+- `08-bilan-neuropsychologique.pdf` : Grober (PERSONNE, ner) — « e, rappel libre total 21/48 déficitaire Grober et Buschke, rappel total 45/4 »
+- `08-bilan-neuropsychologique.pdf` : Buschke (PERSONNE, propagation) — « libre total 21/48 déficitaire Grober et Buschke, rappel total 45/48 normal Fi »
+- `08-bilan-neuropsychologique.pdf` : Korsakoff (PERSONNE, propagation) — « profil n'est pas celui d'un syndrome de Korsakoff. Il n'évoque pas non plus une »
+- `09-courriels-medecin-traitant.txt` : Scheuermann (PERSONNE, ner) — « argument à ce stade pour une maladie de Scheuermann ou un syndrome de la queue de »
+
+### Passages perdus sans être masqués (règles + modèle local)
+
+- `03-demande-admission-smra.pdf` : 11 passages sur 11
 
 ## Détecteur d'avant chaque lot de documents
 

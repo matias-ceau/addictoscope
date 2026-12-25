@@ -40,8 +40,11 @@ Version **0.1.0**, prototype de recherche ([journal des versions](CHANGELOG.md))
   ([note RGPD](docs/rgpd-pseudonymisation.md)).
 - **La relecture humaine est obligatoire** : un nom qu'aucun détecteur n'a
   repéré reste lisible, et la vérification finale ne le signale pas.
-- **Pseudonymisation** : 681 identifiants fictifs sur 682 retirés, mais sur les
-  documents qui ont servi à corriger les règles. Avec les règles d'avant
+- **Pseudonymisation** : sur dix documents fictifs difficiles, écrits sans
+  connaître les règles, **212 mentions identifiantes sur 273 masquées
+  (77,6 %)** ; aucune des 15 adresses ne l'est entièrement, aucun employeur
+  non plus. Un scan de plusieurs pages peut aussi sortir vide. Ailleurs, 681
+  identifiants fictifs sur 682 retirés, mais sur les documents qui ont servi à corriger les règles. Avec les règles d'avant
   l'arrivée des six dossiers longs : 303 sur 311 (97,4 %), et 14 adresses sur
   19. 78 masques sur 4 357 posés à tort (1,7 %). Données synthétiques, petit
   échantillon : [méthode, oublis et limites](docs/evaluation-pseudonymisation.md).
@@ -290,7 +293,8 @@ uv run python scripts/make_fictional_dossiers.py  # puis les dossiers cliniques 
 cd web && npx vite-node scripts/eval-pseudonymisation.ts --history   # rien n'est envoyé
 ```
 
-Compare le PDF masqué aux identifiants plantés de `ground_truth.json` et écrit
+Compare le PDF masqué aux identifiants plantés de `ground_truth.json` et du
+[jeu figé](data/anonymized/jeu-fige/README.md), et écrit
 [`data/processed/pseudonymisation/rapport.md`](data/processed/pseudonymisation/rapport.md).
 Lecture : [docs/evaluation-pseudonymisation.md](docs/evaluation-pseudonymisation.md).
 

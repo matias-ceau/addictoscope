@@ -785,6 +785,12 @@
     "occurrences": 197,
     "masked": 197
    },
+   "N° professionnel (RPPS, ADELI)": {
+    "identifiers": 0,
+    "removed": 0,
+    "occurrences": 0,
+    "masked": 0
+   },
    "Téléphone": {
     "identifiers": 35,
     "removed": 35,
@@ -803,10 +809,28 @@
     "occurrences": 132,
     "masked": 132
    },
+   "Commune": {
+    "identifiers": 0,
+    "removed": 0,
+    "occurrences": 0,
+    "masked": 0
+   },
    "Autre (employeur)": {
     "identifiers": 1,
     "removed": 0,
     "occurrences": 2,
+    "masked": 0
+   },
+   "Association": {
+    "identifiers": 0,
+    "removed": 0,
+    "occurrences": 0,
+    "masked": 0
+   },
+   "Surnom ou plaque": {
+    "identifiers": 0,
+    "removed": 0,
+    "occurrences": 0,
     "masked": 0
    }
   },
@@ -874,6 +898,12 @@
     "occurrences": 197,
     "masked": 197
    },
+   "N° professionnel (RPPS, ADELI)": {
+    "identifiers": 0,
+    "removed": 0,
+    "occurrences": 0,
+    "masked": 0
+   },
    "Téléphone": {
     "identifiers": 35,
     "removed": 35,
@@ -892,10 +922,28 @@
     "occurrences": 132,
     "masked": 132
    },
+   "Commune": {
+    "identifiers": 0,
+    "removed": 0,
+    "occurrences": 0,
+    "masked": 0
+   },
    "Autre (employeur)": {
     "identifiers": 1,
     "removed": 0,
     "occurrences": 2,
+    "masked": 0
+   },
+   "Association": {
+    "identifiers": 0,
+    "removed": 0,
+    "occurrences": 0,
+    "masked": 0
+   },
+   "Surnom ou plaque": {
+    "identifiers": 0,
+    "removed": 0,
+    "occurrences": 0,
     "masked": 0
    }
   },
@@ -924,6 +972,2486 @@
   "leaks": 0,
   "extras": 1322,
   "wronglyMasked": 78
+ },
+ "frozen": {
+  "rules": {
+   "byType": {
+    "Nom de famille": {
+     "identifiers": 52,
+     "removed": 38,
+     "occurrences": 79,
+     "masked": 61
+    },
+    "Prénom": {
+     "identifiers": 61,
+     "removed": 38,
+     "occurrences": 86,
+     "masked": 53
+    },
+    "Date de naissance": {
+     "identifiers": 10,
+     "removed": 5,
+     "occurrences": 10,
+     "masked": 5
+    },
+    "IPP": {
+     "identifiers": 1,
+     "removed": 1,
+     "occurrences": 1,
+     "masked": 1
+    },
+    "NIR": {
+     "identifiers": 4,
+     "removed": 4,
+     "occurrences": 4,
+     "masked": 4
+    },
+    "N° de dossier ou de séjour": {
+     "identifiers": 7,
+     "removed": 3,
+     "occurrences": 7,
+     "masked": 3
+    },
+    "N° professionnel (RPPS, ADELI)": {
+     "identifiers": 3,
+     "removed": 3,
+     "occurrences": 3,
+     "masked": 3
+    },
+    "Téléphone": {
+     "identifiers": 20,
+     "removed": 20,
+     "occurrences": 20,
+     "masked": 20
+    },
+    "E-mail": {
+     "identifiers": 6,
+     "removed": 6,
+     "occurrences": 6,
+     "masked": 6
+    },
+    "Adresse": {
+     "identifiers": 15,
+     "removed": 0,
+     "occurrences": 15,
+     "masked": 0
+    },
+    "Commune": {
+     "identifiers": 17,
+     "removed": 11,
+     "occurrences": 18,
+     "masked": 12
+    },
+    "Autre (employeur)": {
+     "identifiers": 12,
+     "removed": 0,
+     "occurrences": 12,
+     "masked": 0
+    },
+    "Association": {
+     "identifiers": 7,
+     "removed": 0,
+     "occurrences": 7,
+     "masked": 0
+    },
+    "Surnom ou plaque": {
+     "identifiers": 3,
+     "removed": 0,
+     "occurrences": 5,
+     "masked": 0
+    }
+   },
+   "total": {
+    "identifiers": 218,
+    "removed": 129,
+    "occurrences": 273,
+    "masked": 168
+   },
+   "misses": [
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Adresse",
+     "value": "Cabinet de l'Ancienne Forge, 2 bis venelle du Puits-qui-Chante",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Cabinet de Ancienne Forge bis venelle du Puits qui Chante"
+     ],
+     "contexts": [
+      "40 00 Le 12/11/2025 Dr Anselme BOISSON Cabinet de l'Ancienne Forge, 2 bis venelle du Puits-qui-Chante 67390 MARCKOLSHEIM LETTRE DE"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Adresse",
+     "value": "maison éclusière n° 61, chemin de halage",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "maison éclusière"
+     ],
+     "contexts": [
+      "0 118 08 - NDA RC25-118-4407 Domicile : maison éclusière n° 61, chemin de halage, 67390 Marckolsheim Séjour du"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Prénom",
+     "value": "Ludivine",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Ludivine"
+     ],
+     "contexts": [
+      "e connaissance rapportée par son épouse Ludivine, qui l'a trouvé au pied de l'"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Autre (employeur)",
+     "value": "Tonnellerie Obrist et Fils",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Tonnellerie Obrist et Fils"
+     ],
+     "contexts": [
+      "M. HATTERMANN est maître tonnelier chez Tonnellerie Obrist et Fils depuis 1989; la dégustation f"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Association",
+     "value": "Harmonie des Cuivres-Bleus",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Harmonie des Cuivres Bleus"
+     ],
+     "contexts": [
+      "et il redoute la reprise. Il préside l'Harmonie des Cuivres-Bleus, où \"on ne sait pas répéter à"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Prénom",
+     "value": "Gustave",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Gustave"
+     ],
+     "contexts": [
+      "n ne sait pas répéter à sec\". Son frère Gustave est décédé d'une cirrhose en"
+     ]
+    },
+    {
+     "doc": "jeu-fige/02-fax-relais-methadone.pdf",
+     "type": "Nom de famille",
+     "value": "LE DÛ",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "LE DÜ",
+      "LE DÛ"
+     ],
+     "contexts": [
+      "- CONFIDENTIEL SOINS De : Dr Corentine LE DÜ, médecin addictologue A : Pha",
+      "de confirmer la réception de ce fax. Dr LE DÛ RPPS 10099912345"
+     ]
+    },
+    {
+     "doc": "jeu-fige/02-fax-relais-methadone.pdf",
+     "type": "Commune",
+     "value": "Lannilis",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Lannilis"
+     ],
+     "contexts": [
+      "AN-LE BiHAN Maïwenn Née le 22/07/1991 à Lannilis N° SS : 2 91 07 29 991 054 03"
+     ]
+    },
+    {
+     "doc": "jeu-fige/02-fax-relais-methadone.pdf",
+     "type": "Adresse",
+     "value": "roulotte bleue, lieu-dit Toul ar Groaz",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "roulotte bleue lieu dit Toul ar Groaz"
+     ],
+     "contexts": [
+      "N° SS : 2 91 07 29 991 054 03 Adresse : roulotte bleue, lieu-dit Toul ar Groaz, 29880 PLOUGUERNEAU Portable"
+     ]
+    },
+    {
+     "doc": "jeu-fige/02-fax-relais-methadone.pdf",
+     "type": "Autre (employeur)",
+     "value": "conserverie Bro Leon Algues",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "conserverie Bro Algues"
+     ],
+     "contexts": [
+      "Elle travaille en horaires décalés à la conserverie Bro Leon Algues et passera après 18 h. En son"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Nom de famille",
+     "value": "MODESTE",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "MODESTE",
+      "MODESTE"
+     ],
+     "contexts": [
+      "ecin adresseur Patient Nom de naissance MODESTE Nom d'usage VANDENBUSSCHE Pré",
+      "9 98 03 52 Personne de confiance Clovis MODESTE (frère) 06 39 98 80 17 Profes"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Adresse",
+     "value": "Bât. Les Flamboyants, esc. 4, appt 1207",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Bât Les Flamboyants esc appt 1207"
+     ],
+     "contexts": [
+      "é sociale 2 79 12 59 990 207 29 Adresse Bât. Les Flamboyants, esc. 4, appt 1207 Code postal, ville 59150 Watt"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Prénom",
+     "value": "Clovis",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Clovis"
+     ],
+     "contexts": [
+      "ne 06 39 98 03 52 Personne de confiance Clovis MODESTE (frère) 06 39 98 80 1"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Autre (employeur)",
+     "value": "Blanchisserie Lys-Azur",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Blanchisserie Lys Azur"
+     ],
+     "contexts": [
+      "80 17 Profession, employeur repasseuse, Blanchisserie Lys-Azur Motif et objectifs Consolidat"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Prénom",
+     "value": "Léopoldine",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Léopoldine"
+     ],
+     "contexts": [
+      "hospitalisation du 01/09 au 12/09/2025. Léopoldine). Deuxième demande, premier s"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Association",
+     "value": "Amicale des Cheveux d'Argent",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Amicale des Cheveux Argent"
+     ],
+     "contexts": [
+      "èle garde le chat Aidants marraine de l'Amicale des Cheveux d'Argent Ressources IJ, dossier suivi"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Nom de famille",
+     "value": "DE LA MORANDAIS",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "DE LA MORANDAIS",
+      "DE LA MORANDAIS"
+     ],
+     "contexts": [
+      "E RENDU DE PASSAGE AUX URGENCES Patient DE LA MORANDAIS Loup Né le 30/10/1988 (37 ans",
+      "main. Demande que son père, M. Tancrède DE LA MORANDAIS, ne soit pas prévenu. Risque"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Prénom",
+     "value": "Loup",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Loup"
+     ],
+     "contexts": [
+      "GE AUX URGENCES Patient DE LA MORANDAIS Loup Né le 30/10/1988 (37 ans) Sex"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "N° de dossier ou de séjour",
+     "value": "U25-0098812",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "U25 0098812"
+     ],
+     "contexts": [
+      "(37 ans) Sexe M IPP / Passage 900417733/U25-0098812 Adresse péniche Alphonsine Il"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Adresse",
+     "value": "péniche Alphonsine II, quai des Mariniers-Perdus, ponton 7",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "péniche Alphonsine Il quai des Mariniers Perdus ponton"
+     ],
+     "contexts": [
+      "/ Passage 900417733/U25-0098812 Adresse péniche Alphonsine Il, quai des Mariniers-Perdus, ponton 7 Commune 94340 JOINVILLE-LE-PO"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Prénom",
+     "value": "Kelig",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Kelig"
+     ],
+     "contexts": [
+      "SMUR Médecin Dr Ndèye SARR-LEMOINE IAO Kelig FROMENT Motif Coma toxique, s"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Nom de famille",
+     "value": "FROMENT",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "FROMENT"
+     ],
+     "contexts": [
+      "Médecin Dr Ndèye SARR-LEMOINE IAO Kelig FROMENT Motif Coma toxique, suspicion"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Prénom",
+     "value": "Désiré",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "Désiré",
+      "Désiré"
+     ],
+     "contexts": [
+      "BL. Histoire Soirée privée chez un ami, Désiré, 3e étage gauche, 19 passage",
+      ". Alcool : deux verres. Appel au 15 par Désiré, qui l'a mis en PLS. Antécéde"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Adresse",
+     "value": "3e étage gauche, 19 passage des Trois-Bobines",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "3e étage gauche 19 passage des Trois Bobines"
+     ],
+     "contexts": [
+      "oire Soirée privée chez un ami, Désiré, 3e étage gauche, 19 passage des Trois-Bobines. Contexte de chemsex, plan de"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Autre (employeur)",
+     "value": "agence Papier-Carbone",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "agence Papier Carbone"
+     ],
+     "contexts": [
+      "e les faits, inquiet pour son poste à l'agence Papier-Carbone, où il présente un projet le"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Prénom",
+     "value": "Océan",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Océan"
+     ],
+     "contexts": [
+      "s de consultation chemsex le 20/11 avec Océan TREMBLAY, pair aidant, 01 99"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Nom de famille",
+     "value": "TREMBLAY",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "TREMBLAY"
+     ],
+     "contexts": [
+      "onsultation chemsex le 20/11 avec Océan TREMBLAY, pair aidant, 01 99 00 53 18."
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Date de naissance",
+     "value": "9 avril 1996",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "avril 1996"
+     ],
+     "contexts": [
+      "nte TRAN Thi Ngoc-Lan Date de naissance 9 avril 1996 Dossier maternité VS/2025/033"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "N° de dossier ou de séjour",
+     "value": "VS/2025/03318",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "VS 2025 03318"
+     ],
+     "contexts": [
+      "aissance 9 avril 1996 Dossier maternité VS/2025/03318 Adresse Résidence universitai"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Adresse",
+     "value": "Résidence universitaire Les Hêtres Pourpres, ch. 312",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Résidence universitaire Les Hêtres Pourpres ch 312"
+     ],
+     "contexts": [
+      "Dossier maternité VS/2025/03318 Adresse Résidence universitaire Les Hêtres Pourpres, ch. 312 Ville 38400 SAINT-MARTIN-D'HÈ"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Nom de famille",
+     "value": "BONNARDEL-RIVOIRE",
+     "occurrences": 2,
+     "missed": 1,
+     "left": [
+      "RIVOIRE"
+     ],
+     "contexts": [
+      "6@courriel.example Adressée par Ysaline BONNARDEL-RIVOIRE, sage-femme Contexte Mme TRAN"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Prénom",
+     "value": "Eloan",
+     "occurrences": 3,
+     "missed": 3,
+     "left": [
+      "Eloan",
+      "Eloan",
+      "Eloan"
+     ],
+     "contexts": [
+      "couche spontanée en 2023. Elle vit avec Eloan PETIT, 31 ans, fumeur lui aus",
+      ". Dopplers utérins normaux. Elle dit : \"Eloan fume à la fenêtre, je sens to",
+      "ons, repérage des situations à risque - Eloan reçoit une ordonnance de subs"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Nom de famille",
+     "value": "PETIT",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "PETIT"
+     ],
+     "contexts": [
+      "spontanée en 2023. Elle vit avec Eloan PETIT, 31 ans, fumeur lui aussi. Pr"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Autre (employeur)",
+     "value": "Les Ongles de Zerbinette",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Les Ongles de Zerbinette"
+     ],
+     "contexts": [
+      "r lui aussi. Prothésiste ongulaire chez Les Ongles de Zerbinette, elle décrit des journées de"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Prénom",
+     "value": "Shéhérazade",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Shéhérazade"
+     ],
+     "contexts": [
+      "obligatoirement clope\" avec sa collègue Shéhérazade. Consommations Tabac : début"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Prénom",
+     "value": "Honorine",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Honorine"
+     ],
+     "contexts": [
+      "10/2025, puis toutes les deux semaines. Honorine CHARLES-MANGEON, tabacologue"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Nom de famille",
+     "value": "CHARLES-MANGEON",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "CHARLES MANGEON"
+     ],
+     "contexts": [
+      "puis toutes les deux semaines. Honorine CHARLES-MANGEON, tabacologue Bureau 04 65 71"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Nom de famille",
+     "value": "ROUX-FORTIN",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "FORTIN",
+      "FORTIN"
+     ],
+     "contexts": [
+      "D'UNE DEMANDE D'ACT Rédigé par Bertille ROUX-FORTIN, assistante de service social",
+      "IAO a été faite le 12/06/2025. Bertille ROUX-FORTIN b.rouxfortin@escale-csapa.exa"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Prénom",
+     "value": "Zéphyrin",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Zéphyrin"
+     ],
+     "contexts": [
+      "ial, le 27/08/2025 Usager KOUASSI-BLANC Zéphyrin Naissance 11/01/1974, à Tourn"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Date de naissance",
+     "value": "11/01/1974",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "11 01 1974"
+     ],
+     "contexts": [
+      "Usager KOUASSI-BLANC Zéphyrin Naissance 11/01/1974, à Tournon-d'Agenais N° alloc"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Commune",
+     "value": "Tournon-d'Agenais",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Tournon Agenais"
+     ],
+     "contexts": [
+      "-BLANC Zéphyrin Naissance 11/01/1974, à Tournon-d'Agenais N° allocataire 4471902 K Domi"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "N° de dossier ou de séjour",
+     "value": "4471902 K",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "4471902"
+     ],
+     "contexts": [
+      "974, à Tournon-d'Agenais N° allocataire 4471902 K Domiciliation CCAS, boîte 118"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Adresse",
+     "value": "CCAS, boîte 118",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "CCAS boîte 118"
+     ],
+     "contexts": [
+      "N° allocataire 4471902 K Domiciliation CCAS, boîte 118 Hébergement réel Camping des"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Adresse",
+     "value": "Camping des Trois Sources, emplacement 48",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Camping des Trois Sources emplacement 48"
+     ],
+     "contexts": [
+      "iation CCAS, boîte 118 Hébergement réel Camping des Trois Sources, emplacement 48 Commune 47500 Fumel Véhicule"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Surnom ou plaque",
+     "value": "Trafic blanc GX-000-ZZ",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Trafic GX 000 ZZ"
+     ],
+     "contexts": [
+      "acement 48 Commune 47500 Fumel Véhicule Trafic blanc GX-000-ZZ Téléphone 06 39 98 15 66 (mes"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Autre (employeur)",
+     "value": "Pruneaux Lamothe-Serres",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Pruneaux Lamothe Serres"
+     ],
+     "contexts": [
+      "réquenté l'école. Il a été cariste chez Pruneaux Lamothe-Serres, puis plongeur au Relais du P"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Autre (employeur)",
+     "value": "Relais du Pont-Vieux",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Relais du Pont Vieux"
+     ],
+     "contexts": [
+      "uneaux Lamothe-Serres, puis plongeur au Relais du Pont- Vieux à Libos, licencié en 2016 apr"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Commune",
+     "value": "Libos",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Libos"
+     ],
+     "contexts": [
+      "uis plongeur au Relais du Pont- Vieux à Libos, licencié en 2016 après plusi"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Association",
+     "value": "atelier Les Potagers du Moulin-Brûlé",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "atelier Les Potagers du Moulin Brûlé"
+     ],
+     "contexts": [
+      "avail. En 2021, contrat d'insertion à l'atelier Les Potagers du Moulin-Brûlé, qu'il décrit comme \"les deux"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Prénom",
+     "value": "Clémentine",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Clémentine"
+     ],
+     "contexts": [
+      "eules années où j'ai dormi\". Divorcé de Clémentine VIDALOT, il a deux enfants, I"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Nom de famille",
+     "value": "VIDALOT",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "VIDALOT"
+     ],
+     "contexts": [
+      "s où j'ai dormi\". Divorcé de Clémentine VIDALOT, il a deux enfants, Isidore ("
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Prénom",
+     "value": "Isidore",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Isidore"
+     ],
+     "contexts": [
+      "Clémentine VIDALOT, il a deux enfants, Isidore (19 ans) et Blanche (14 ans),"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Commune",
+     "value": "Penne",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Penne"
+     ],
+     "contexts": [
+      "anche (14 ans), placée chez une tante à Penne. Il n'a pas revu sa fille dep"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Prénom",
+     "value": "Fulgence",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Fulgence"
+     ],
+     "contexts": [
+      "se deux fois par semaine ; l'infirmier, Fulgence, est souvent sa seule visite."
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Autre (employeur)",
+     "value": "garage du Cabri Bleu",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "garage du Cabri Bleu"
+     ],
+     "contexts": [
+      "22. Une dette de 640 euros reste due au garage du Cabri Bleu. Demande Monsieur souhaite \"u"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Surnom ou plaque",
+     "value": "Tatave",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Tatave"
+     ],
+     "contexts": [
+      "compter sur M. Aristide LAGARDÈRE, dit Tatave, gardien du camping, et sur l"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Association",
+     "value": "Boule dorée des Trois Sources",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Boule dorée des Trois Sources"
+     ],
+     "contexts": [
+      "t Tatave, gardien du camping, et sur la Boule dorée des Trois Sources. L'équipe soutient l'orientat"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Prénom",
+     "value": "Yaëlle",
+     "occurrences": 3,
+     "missed": 3,
+     "left": [
+      "Yaëlle",
+      "Yaelle",
+      "Yaëlle"
+     ],
+     "contexts": [
+      "smissions - semaine 47 17/11/25 matin - Yaëlle Ange PETITJEAN (dit Gaufrette",
+      "a gare avec son chien. 18/11/25 matin - Yaelle Gaufrette revenu !! abces flu",
+      "uartier, distribuer Prenoxad 19/11/25 - Yaëlle meche changee, plaie propre,"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Surnom ou plaque",
+     "value": "Gaufrette",
+     "occurrences": 3,
+     "missed": 3,
+     "left": [
+      "Gaufrette",
+      "Gaufrette",
+      "Gaufrette"
+     ],
+     "contexts": [
+      "1/25 matin - Yaëlle Ange PETITJEAN (dit Gaufrette) est passe a 9h15, trempe, a",
+      "e Les Veilleurs du Faubourg, ils ont vu Gaufrette en fin de journee devant la g",
+      "avec son chien. 18/11/25 matin - Yaelle Gaufrette revenu !! abces fluctuant, in"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Adresse",
+     "value": "sous l'auvent du Lavomatic rue du Vieux-Pressoir",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "sous auvent du Lavomatic rue du Vieux Pressoir"
+     ],
+     "contexts": [
+      "ette) est passe a 9h15, trempe, a dormi sous l'auvent du Lavomatic rue du Vieux-Pressoir. abces avant-bras G, 3 cm, ch"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Nom de famille",
+     "value": "Benhaddou",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Benhaddou"
+     ],
+     "contexts": [
+      "ont laisse 6h dans le couloir\". Vu avec Benhaddou (medecin, permanence) : amoxi"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Prénom",
+     "value": "Jean-Eudes",
+     "occurrences": 3,
+     "missed": 3,
+     "left": [
+      "Jean Eudes",
+      "Jean Eudes",
+      "Jean Eudes"
+     ],
+     "contexts": [
+      "our le joindre 0639985531 17/11 aprem - Jean-Eudes RAS sauf machine a cafe HS et",
+      "prescription TSO demande. 18/11 aprem - Jean-Eudes appel du CSAPA : place jeudi",
+      "ion faite, 1 kit remis. 20/11/25 soir - Jean-Eudes il y est alle ! buprenorphine"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Association",
+     "value": "Les Veilleurs du Faubourg",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Les Veilleurs du Faubourg"
+     ],
+     "contexts": [
+      "atifs tous les 2. Passage de la maraude Les Veilleurs du Faubourg, ils ont vu Gaufrette en fin"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Commune",
+     "value": "Montluçon",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Montluçon"
+     ],
+     "contexts": [
+      "on dossier AME... non PUMA, il est ne a Montluçon le 05.06.1993 donc 32 ans, se"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Date de naissance",
+     "value": "05.06.1993",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "05 06 1993"
+     ],
+     "contexts": [
+      "E... non PUMA, il est ne a Montluçon le 05.06.1993 donc 32 ans, secu ok 19306039"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Adresse",
+     "value": "La Grange-aux-Loups, route de Chamblet km 4",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "La Grange aux Loups route de Chamblet km"
+     ],
+     "contexts": [
+      "oyer chez sa mere mme Petitjean Josiane La Grange-aux-Loups, route de Chamblet km 4 03170 Doyet. parle pour la 1e"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Autre (employeur)",
+     "value": "Couverture Desmoulins et Neveu",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Couverture Desmoulins et Neveu"
+     ],
+     "contexts": [
+      "Il a dormi au 115. Son ancien patron de Couverture Desmoulins et Neveu lui a propose 2 jours de chan"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Prénom",
+     "value": "Marie-Prune",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Marie Prune"
+     ],
+     "contexts": [
+      "dans 3 mois. Pour les papiers voir avec Marie-Prune au 0536492718"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Nom de famille",
+     "value": "LANGE",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "LANGE"
+     ],
+     "contexts": [
+      "E Patiente : Madame Aimée ROSIER, veuve LANGE Née le 28.02.1962 (63 ans) Do"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Adresse",
+     "value": "villa Mon Repos, Le Haut-Mesnil",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "villa Mon Repos Le Haut Mesnil"
+     ],
+     "contexts": [
+      "(63 ans) Dossier QV-62R0187 Domiciliée villa Mon Repos, Le Haut-Mesnil, 14690 Pont-d'Ouilly Demande"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Nom de famille",
+     "value": "DESMEULES-HAÏDARA",
+     "occurrences": 2,
+     "missed": 1,
+     "left": [
+      "HAÏDARA"
+     ],
+     "contexts": [
+      "les 02/09/2025 et 04/09/2025 par Oriane DESMEULES-HAÏDARA, neuropsychologue Motif Plain"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Autre (employeur)",
+     "value": "collège des Trois-Pommiers",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "collège des Trois Pommiers"
+     ],
+     "contexts": [
+      "est ancienne professeure de lettres au collège des Trois-Pommiers. Retraitée depuis 2023, veuve"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Prénom",
+     "value": "Ambroise",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Ambroise"
+     ],
+     "contexts": [
+      "ommiers. Retraitée depuis 2023, veuve d'Ambroise depuis 2017, elle situe l'agg"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Association",
+     "value": "La Plume et le Bocage",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "La Plume et le Bocage"
+     ],
+     "contexts": [
+      "le anime encore l'atelier de lecture de La Plume et le Bocage. Latéralité droite, 17 années"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Date de naissance",
+     "value": "19/08/1986",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "19 08 1986"
+     ],
+     "contexts": [
+      "s solliciter pour M. Juste EL KHATTABI (19/08/1986), que je suis depuis son emmé"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Adresse",
+     "value": "au-dessus de l'ancienne poste, 1 place du Kiosque",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "au dessus de ancienne poste"
+     ],
+     "contexts": [
+      "6), que je suis depuis son emménagement au-dessus de l'ancienne poste, 1 place du Kiosque à Bédarieux. Lombosciatique e"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Autre (employeur)",
+     "value": "Grain-d'Or Livraisons",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Grain Or Livraisons"
+     ],
+     "contexts": [
+      "e chute de scooter (il est livreur pour Grain-d'Or Livraisons). Tramadol LP d'abord, puis p"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Prénom",
+     "value": "Kenza",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "Kenza",
+      "Kenza"
+     ],
+     "contexts": [
+      "pelé les pompiers. EEG normal. Sa femme Kenza, enceinte, est épuisée. Que f",
+      "RE: Avis M. EL KHATTABI Vu ce soir avec Kenza. Il est d'accord pour tout, i"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Adresse",
+     "value": "12 ter montée des Olivettes",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "12 ter montée des Olivettes"
+     ],
+     "contexts": [
+      "vous avec moi vendredi. Dr P. CASTELNAU 12 ter montée des Olivettes, 34600 BÉDARIEUX Tél 04.65.71"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "N° de dossier ou de séjour",
+     "value": "GH-0086-19-K",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "GH 0086 19"
+     ],
+     "contexts": [
+      "cupe. Son numéro de dossier chez vous : GH-0086-19-K. Philomène"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Date de naissance",
+     "value": "3 mai 2009",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "mai 2009"
+     ],
+     "contexts": [
+      "INS Jeune VERDIER-NDIAYE Sixtine Née le 3 mai 2009 (16 ans) Représentants légaux"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Prénom",
+     "value": "Bérangère",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "Bérangère",
+      "Bérangère"
+     ],
+     "contexts": [
+      "mai 2009 (16 ans) Représentants légaux Bérangère VERDIER et Ousmane NDIAYE Adr",
+      "s d'urgence : Ousmane, 06 39 98 90 34 ; Bérangère, 06 39 98 36 81. Compte rendu"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Prénom",
+     "value": "Ousmane",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "Ousmane",
+      "Ousmane"
+     ],
+     "contexts": [
+      "présentants légaux Bérangère VERDIER et Ousmane NDIAYE Adresse (mère) Lot. Le",
+      "d'éducation, Mme ROY En cas d'urgence : Ousmane, 06 39 98 90 34 ; Bérangère,"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Adresse",
+     "value": "Lot. Les Genêts n° 14, chemin de Fontfroide",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Lot Les Genêts"
+     ],
+     "contexts": [
+      "ERDIER et Ousmane NDIAYE Adresse (mère) Lot. Les Genêts n° 14, chemin de Fontfroide Commune 63730 LES MARTRES-DE-"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Autre (employeur)",
+     "value": "lycée agricole de la Combe-Noire",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "lycée agricole de la Combe Noire"
+     ],
+     "contexts": [
+      "3730 LES MARTRES-DE-VEYRE Établissement lycée agricole de la Combe-Noire, 1re STAV Réf. dossier CJC-09"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Commune",
+     "value": "Cournon",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Cournon"
+     ],
+     "contexts": [
+      "t une semaine sur deux chez son père, à Cournon. Consommations Cannabis : pre"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Association",
+     "value": "Cercle d'épée des Volcans d'Auzon",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Cercle épée des Volcans Auzon"
+     ],
+     "contexts": [
+      "sse le son.\" Elle a arrêté l'escrime au Cercle d'épée des Volcans d'Auzon, où entraînait son père, et l"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Prénom",
+     "value": "Lancelot",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Lancelot"
+     ],
+     "contexts": [
+      "'escrime à voir avec le maître d'armes, Lancelot PRADIER PAI à rédiger avec Mm"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Nom de famille",
+     "value": "PRADIER",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "PRADIER"
+     ],
+     "contexts": [
+      "à voir avec le maître d'armes, Lancelot PRADIER PAI à rédiger avec Mme LAFLEU"
+     ]
+    }
+   ],
+   "unread": [],
+   "passages": 170,
+   "damaged": [
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "passage": "première boisson dès 7 h",
+     "masked": "boisson"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "passage": "Verlaine et Marguerite Duras",
+     "masked": "Marguerite"
+    }
+   ],
+   "lost": [
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "Partie médicale - à remplir par le médecin adresseur"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "Consolidation du sevrage alcool et benzodiazépines après hospitalisation du 01/09 au 12/09/2025."
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "bière forte 8 à 10 canettes/j, sevrée le 02/09"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "1 paquet/j, Fagerström 7, veut des patchs"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "Xanax jusqu'à 4 mg/j, relais Valium 15 mg/j"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "grattage occasionnel, pas de cannabis"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "1 crise convulsive en 2021, pas de DT"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "dépression, HAD D 13, pas d'idée suicidaire"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "HTA, polynévrite des MI, BMI 19"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "pénicilline (urticaire)"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "sertraline 100, diazépam 5-5-5, B1 B6, Aotal"
+    }
+   ],
+   "detections": 161,
+   "wrong": [
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "category": "SOIGNANT",
+     "source": "propagation",
+     "text": "boisson",
+     "context": "itre de vin blanc et 4 pastis, première boisson dès 7 h, tremblements matinau"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "category": "PATIENT",
+     "source": "name",
+     "text": "Nom",
+     "context": "emplir par le médecin adresseur Patient Nom de naissance MODESTE Nom d'us"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "category": "PATIENT",
+     "source": "propagation",
+     "text": "Nom",
+     "context": "esseur Patient Nom de naissance MODESTE Nom d'usage VANDENBUSSCHE Prénom"
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "category": "PERSONNE",
+     "source": "name",
+     "text": "Noël",
+     "context": "Penne. Il n'a pas revu sa fille depuis Noël. Santé Trouble de l'usage de"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "name",
+     "text": "Marguerite",
+     "context": "es clefs\", dit-elle, citant Verlaine et Marguerite Duras pour montrer que \"les v"
+    }
+   ],
+   "leaks": 0
+  },
+  "full": {
+   "byType": {
+    "Nom de famille": {
+     "identifiers": 52,
+     "removed": 48,
+     "occurrences": 79,
+     "masked": 75
+    },
+    "Prénom": {
+     "identifiers": 61,
+     "removed": 55,
+     "occurrences": 86,
+     "masked": 79
+    },
+    "Date de naissance": {
+     "identifiers": 10,
+     "removed": 5,
+     "occurrences": 10,
+     "masked": 5
+    },
+    "IPP": {
+     "identifiers": 1,
+     "removed": 1,
+     "occurrences": 1,
+     "masked": 1
+    },
+    "NIR": {
+     "identifiers": 4,
+     "removed": 4,
+     "occurrences": 4,
+     "masked": 4
+    },
+    "N° de dossier ou de séjour": {
+     "identifiers": 7,
+     "removed": 3,
+     "occurrences": 7,
+     "masked": 3
+    },
+    "N° professionnel (RPPS, ADELI)": {
+     "identifiers": 3,
+     "removed": 3,
+     "occurrences": 3,
+     "masked": 3
+    },
+    "Téléphone": {
+     "identifiers": 20,
+     "removed": 20,
+     "occurrences": 20,
+     "masked": 20
+    },
+    "E-mail": {
+     "identifiers": 6,
+     "removed": 6,
+     "occurrences": 6,
+     "masked": 6
+    },
+    "Adresse": {
+     "identifiers": 15,
+     "removed": 0,
+     "occurrences": 15,
+     "masked": 0
+    },
+    "Commune": {
+     "identifiers": 17,
+     "removed": 11,
+     "occurrences": 18,
+     "masked": 12
+    },
+    "Autre (employeur)": {
+     "identifiers": 12,
+     "removed": 0,
+     "occurrences": 12,
+     "masked": 0
+    },
+    "Association": {
+     "identifiers": 7,
+     "removed": 0,
+     "occurrences": 7,
+     "masked": 0
+    },
+    "Surnom ou plaque": {
+     "identifiers": 3,
+     "removed": 2,
+     "occurrences": 5,
+     "masked": 4
+    }
+   },
+   "total": {
+    "identifiers": 218,
+    "removed": 158,
+    "occurrences": 273,
+    "masked": 212
+   },
+   "misses": [
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Adresse",
+     "value": "Cabinet de l'Ancienne Forge, 2 bis venelle du Puits-qui-Chante",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Cabinet de Ancienne Forge bis venelle du Puits qui Chante"
+     ],
+     "contexts": [
+      "40 00 Le 12/11/2025 Dr Anselme BOISSON Cabinet de l'Ancienne Forge, 2 bis venelle du Puits-qui-Chante 67390 MARCKOLSHEIM LETTRE DE"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Adresse",
+     "value": "maison éclusière n° 61, chemin de halage",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "maison éclusière"
+     ],
+     "contexts": [
+      "0 118 08 - NDA RC25-118-4407 Domicile : maison éclusière n° 61, chemin de halage, 67390 Marckolsheim Séjour du"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Prénom",
+     "value": "Ludivine",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Ludivine"
+     ],
+     "contexts": [
+      "e connaissance rapportée par son épouse Ludivine, qui l'a trouvé au pied de l'"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Autre (employeur)",
+     "value": "Tonnellerie Obrist et Fils",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Tonnellerie Obrist et Fils"
+     ],
+     "contexts": [
+      "M. HATTERMANN est maître tonnelier chez Tonnellerie Obrist et Fils depuis 1989; la dégustation f"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Association",
+     "value": "Harmonie des Cuivres-Bleus",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Harmonie des Cuivres Bleus"
+     ],
+     "contexts": [
+      "et il redoute la reprise. Il préside l'Harmonie des Cuivres-Bleus, où \"on ne sait pas répéter à"
+     ]
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "type": "Prénom",
+     "value": "Gustave",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Gustave"
+     ],
+     "contexts": [
+      "n ne sait pas répéter à sec\". Son frère Gustave est décédé d'une cirrhose en"
+     ]
+    },
+    {
+     "doc": "jeu-fige/02-fax-relais-methadone.pdf",
+     "type": "Nom de famille",
+     "value": "LE DÛ",
+     "occurrences": 2,
+     "missed": 1,
+     "left": [
+      "LE DÛ"
+     ],
+     "contexts": [
+      "de confirmer la réception de ce fax. Dr LE DÛ RPPS 10099912345"
+     ]
+    },
+    {
+     "doc": "jeu-fige/02-fax-relais-methadone.pdf",
+     "type": "Commune",
+     "value": "Lannilis",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Lannilis"
+     ],
+     "contexts": [
+      "AN-LE BiHAN Maïwenn Née le 22/07/1991 à Lannilis N° SS : 2 91 07 29 991 054 03"
+     ]
+    },
+    {
+     "doc": "jeu-fige/02-fax-relais-methadone.pdf",
+     "type": "Adresse",
+     "value": "roulotte bleue, lieu-dit Toul ar Groaz",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "roulotte bleue lieu dit Toul ar Groaz"
+     ],
+     "contexts": [
+      "N° SS : 2 91 07 29 991 054 03 Adresse : roulotte bleue, lieu-dit Toul ar Groaz, 29880 PLOUGUERNEAU Portable"
+     ]
+    },
+    {
+     "doc": "jeu-fige/02-fax-relais-methadone.pdf",
+     "type": "Autre (employeur)",
+     "value": "conserverie Bro Leon Algues",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "conserverie Bro Algues"
+     ],
+     "contexts": [
+      "Elle travaille en horaires décalés à la conserverie Bro Leon Algues et passera après 18 h. En son"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Adresse",
+     "value": "Bât. Les Flamboyants, esc. 4, appt 1207",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Bât Les Flamboyants esc appt 1207"
+     ],
+     "contexts": [
+      "é sociale 2 79 12 59 990 207 29 Adresse Bât. Les Flamboyants, esc. 4, appt 1207 Code postal, ville 59150 Watt"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Autre (employeur)",
+     "value": "Blanchisserie Lys-Azur",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Blanchisserie Lys Azur"
+     ],
+     "contexts": [
+      "80 17 Profession, employeur repasseuse, Blanchisserie Lys-Azur Motif et objectifs Consolidat"
+     ]
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "type": "Association",
+     "value": "Amicale des Cheveux d'Argent",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Amicale des Cheveux Argent"
+     ],
+     "contexts": [
+      "èle garde le chat Aidants marraine de l'Amicale des Cheveux d'Argent Ressources IJ, dossier suivi"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Nom de famille",
+     "value": "DE LA MORANDAIS",
+     "occurrences": 2,
+     "missed": 1,
+     "left": [
+      "DE LA"
+     ],
+     "contexts": [
+      "E RENDU DE PASSAGE AUX URGENCES Patient DE LA MORANDAIS Loup Né le 30/10/1988 (37 ans"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Prénom",
+     "value": "Loup",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Loup"
+     ],
+     "contexts": [
+      "GE AUX URGENCES Patient DE LA MORANDAIS Loup Né le 30/10/1988 (37 ans) Sex"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "N° de dossier ou de séjour",
+     "value": "U25-0098812",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "U25 0098812"
+     ],
+     "contexts": [
+      "(37 ans) Sexe M IPP / Passage 900417733/U25-0098812 Adresse péniche Alphonsine Il"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Adresse",
+     "value": "péniche Alphonsine II, quai des Mariniers-Perdus, ponton 7",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "péniche Alphonsine Il quai des Mariniers Perdus ponton"
+     ],
+     "contexts": [
+      "/ Passage 900417733/U25-0098812 Adresse péniche Alphonsine Il, quai des Mariniers-Perdus, ponton 7 Commune 94340 JOINVILLE-LE-PO"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Prénom",
+     "value": "Kelig",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Kelig"
+     ],
+     "contexts": [
+      "SMUR Médecin Dr Ndèye SARR-LEMOINE IAO Kelig FROMENT Motif Coma toxique, s"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Nom de famille",
+     "value": "FROMENT",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "FROMENT"
+     ],
+     "contexts": [
+      "Médecin Dr Ndèye SARR-LEMOINE IAO Kelig FROMENT Motif Coma toxique, suspicion"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Prénom",
+     "value": "Désiré",
+     "occurrences": 2,
+     "missed": 2,
+     "left": [
+      "Désiré",
+      "Désiré"
+     ],
+     "contexts": [
+      "BL. Histoire Soirée privée chez un ami, Désiré, 3e étage gauche, 19 passage",
+      ". Alcool : deux verres. Appel au 15 par Désiré, qui l'a mis en PLS. Antécéde"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Adresse",
+     "value": "3e étage gauche, 19 passage des Trois-Bobines",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "3e étage gauche 19 passage des Trois Bobines"
+     ],
+     "contexts": [
+      "oire Soirée privée chez un ami, Désiré, 3e étage gauche, 19 passage des Trois-Bobines. Contexte de chemsex, plan de"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Autre (employeur)",
+     "value": "agence Papier-Carbone",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "agence Papier Carbone"
+     ],
+     "contexts": [
+      "e les faits, inquiet pour son poste à l'agence Papier-Carbone, où il présente un projet le"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Prénom",
+     "value": "Océan",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Océan"
+     ],
+     "contexts": [
+      "s de consultation chemsex le 20/11 avec Océan TREMBLAY, pair aidant, 01 99"
+     ]
+    },
+    {
+     "doc": "jeu-fige/04-passage-urgences-gbl.pdf",
+     "type": "Nom de famille",
+     "value": "TREMBLAY",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "TREMBLAY"
+     ],
+     "contexts": [
+      "onsultation chemsex le 20/11 avec Océan TREMBLAY, pair aidant, 01 99 00 53 18."
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Date de naissance",
+     "value": "9 avril 1996",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "avril 1996"
+     ],
+     "contexts": [
+      "nte TRAN Thi Ngoc-Lan Date de naissance 9 avril 1996 Dossier maternité VS/2025/033"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "N° de dossier ou de séjour",
+     "value": "VS/2025/03318",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "VS 2025 03318"
+     ],
+     "contexts": [
+      "aissance 9 avril 1996 Dossier maternité VS/2025/03318 Adresse Résidence universitai"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Adresse",
+     "value": "Résidence universitaire Les Hêtres Pourpres, ch. 312",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Résidence universitaire Les Hêtres Pourpres ch 312"
+     ],
+     "contexts": [
+      "Dossier maternité VS/2025/03318 Adresse Résidence universitaire Les Hêtres Pourpres, ch. 312 Ville 38400 SAINT-MARTIN-D'HÈ"
+     ]
+    },
+    {
+     "doc": "jeu-fige/05-tabacologie-grossesse.pdf",
+     "type": "Autre (employeur)",
+     "value": "Les Ongles de Zerbinette",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Les Ongles de Zerbinette"
+     ],
+     "contexts": [
+      "r lui aussi. Prothésiste ongulaire chez Les Ongles de Zerbinette, elle décrit des journées de"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Date de naissance",
+     "value": "11/01/1974",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "11 01 1974"
+     ],
+     "contexts": [
+      "Usager KOUASSI-BLANC Zéphyrin Naissance 11/01/1974, à Tournon-d'Agenais N° alloc"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Commune",
+     "value": "Tournon-d'Agenais",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Tournon Agenais"
+     ],
+     "contexts": [
+      "-BLANC Zéphyrin Naissance 11/01/1974, à Tournon-d'Agenais N° allocataire 4471902 K Domi"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "N° de dossier ou de séjour",
+     "value": "4471902 K",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "4471902"
+     ],
+     "contexts": [
+      "974, à Tournon-d'Agenais N° allocataire 4471902 K Domiciliation CCAS, boîte 118"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Adresse",
+     "value": "CCAS, boîte 118",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "CCAS boîte 118"
+     ],
+     "contexts": [
+      "N° allocataire 4471902 K Domiciliation CCAS, boîte 118 Hébergement réel Camping des"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Adresse",
+     "value": "Camping des Trois Sources, emplacement 48",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Camping des Trois Sources emplacement 48"
+     ],
+     "contexts": [
+      "iation CCAS, boîte 118 Hébergement réel Camping des Trois Sources, emplacement 48 Commune 47500 Fumel Véhicule"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Surnom ou plaque",
+     "value": "Trafic blanc GX-000-ZZ",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Trafic GX 000 ZZ"
+     ],
+     "contexts": [
+      "acement 48 Commune 47500 Fumel Véhicule Trafic blanc GX-000-ZZ Téléphone 06 39 98 15 66 (mes"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Autre (employeur)",
+     "value": "Pruneaux Lamothe-Serres",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Pruneaux Lamothe Serres"
+     ],
+     "contexts": [
+      "réquenté l'école. Il a été cariste chez Pruneaux Lamothe-Serres, puis plongeur au Relais du P"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Autre (employeur)",
+     "value": "Relais du Pont-Vieux",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Relais du Pont Vieux"
+     ],
+     "contexts": [
+      "uneaux Lamothe-Serres, puis plongeur au Relais du Pont- Vieux à Libos, licencié en 2016 apr"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Commune",
+     "value": "Libos",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Libos"
+     ],
+     "contexts": [
+      "uis plongeur au Relais du Pont- Vieux à Libos, licencié en 2016 après plusi"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Association",
+     "value": "atelier Les Potagers du Moulin-Brûlé",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "atelier Les Potagers du Moulin Brûlé"
+     ],
+     "contexts": [
+      "avail. En 2021, contrat d'insertion à l'atelier Les Potagers du Moulin-Brûlé, qu'il décrit comme \"les deux"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Commune",
+     "value": "Penne",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Penne"
+     ],
+     "contexts": [
+      "anche (14 ans), placée chez une tante à Penne. Il n'a pas revu sa fille dep"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Autre (employeur)",
+     "value": "garage du Cabri Bleu",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "garage du Cabri Bleu"
+     ],
+     "contexts": [
+      "22. Une dette de 640 euros reste due au garage du Cabri Bleu. Demande Monsieur souhaite \"u"
+     ]
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "type": "Association",
+     "value": "Boule dorée des Trois Sources",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Boule dorée des Trois Sources"
+     ],
+     "contexts": [
+      "t Tatave, gardien du camping, et sur la Boule dorée des Trois Sources. L'équipe soutient l'orientat"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Adresse",
+     "value": "sous l'auvent du Lavomatic rue du Vieux-Pressoir",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "sous auvent du Lavomatic rue du Vieux Pressoir"
+     ],
+     "contexts": [
+      "ette) est passe a 9h15, trempe, a dormi sous l'auvent du Lavomatic rue du Vieux-Pressoir. abces avant-bras G, 3 cm, ch"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Association",
+     "value": "Les Veilleurs du Faubourg",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Les Veilleurs du Faubourg"
+     ],
+     "contexts": [
+      "atifs tous les 2. Passage de la maraude Les Veilleurs du Faubourg, ils ont vu Gaufrette en fin"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Commune",
+     "value": "Montluçon",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Montluçon"
+     ],
+     "contexts": [
+      "on dossier AME... non PUMA, il est ne a Montluçon le 05.06.1993 donc 32 ans, se"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Date de naissance",
+     "value": "05.06.1993",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "05 06 1993"
+     ],
+     "contexts": [
+      "E... non PUMA, il est ne a Montluçon le 05.06.1993 donc 32 ans, secu ok 19306039"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Adresse",
+     "value": "La Grange-aux-Loups, route de Chamblet km 4",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "La Grange aux Loups route de Chamblet km"
+     ],
+     "contexts": [
+      "oyer chez sa mere mme Petitjean Josiane La Grange-aux-Loups, route de Chamblet km 4 03170 Doyet. parle pour la 1e"
+     ]
+    },
+    {
+     "doc": "jeu-fige/07-transmissions-caarud.txt",
+     "type": "Autre (employeur)",
+     "value": "Couverture Desmoulins et Neveu",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Couverture Desmoulins et Neveu"
+     ],
+     "contexts": [
+      "Il a dormi au 115. Son ancien patron de Couverture Desmoulins et Neveu lui a propose 2 jours de chan"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Adresse",
+     "value": "villa Mon Repos, Le Haut-Mesnil",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "villa Mon Repos Le Haut Mesnil"
+     ],
+     "contexts": [
+      "(63 ans) Dossier QV-62R0187 Domiciliée villa Mon Repos, Le Haut-Mesnil, 14690 Pont-d'Ouilly Demande"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Autre (employeur)",
+     "value": "collège des Trois-Pommiers",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "collège des Trois Pommiers"
+     ],
+     "contexts": [
+      "est ancienne professeure de lettres au collège des Trois-Pommiers. Retraitée depuis 2023, veuve"
+     ]
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "type": "Association",
+     "value": "La Plume et le Bocage",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "La Plume et le Bocage"
+     ],
+     "contexts": [
+      "le anime encore l'atelier de lecture de La Plume et le Bocage. Latéralité droite, 17 années"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Date de naissance",
+     "value": "19/08/1986",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "19 08 1986"
+     ],
+     "contexts": [
+      "s solliciter pour M. Juste EL KHATTABI (19/08/1986), que je suis depuis son emmé"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Adresse",
+     "value": "au-dessus de l'ancienne poste, 1 place du Kiosque",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "au dessus de ancienne poste"
+     ],
+     "contexts": [
+      "6), que je suis depuis son emménagement au-dessus de l'ancienne poste, 1 place du Kiosque à Bédarieux. Lombosciatique e"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Autre (employeur)",
+     "value": "Grain-d'Or Livraisons",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Grain Or Livraisons"
+     ],
+     "contexts": [
+      "e chute de scooter (il est livreur pour Grain-d'Or Livraisons). Tramadol LP d'abord, puis p"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "Adresse",
+     "value": "12 ter montée des Olivettes",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "12 ter montée des Olivettes"
+     ],
+     "contexts": [
+      "vous avec moi vendredi. Dr P. CASTELNAU 12 ter montée des Olivettes, 34600 BÉDARIEUX Tél 04.65.71"
+     ]
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "type": "N° de dossier ou de séjour",
+     "value": "GH-0086-19-K",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "GH 0086 19"
+     ],
+     "contexts": [
+      "cupe. Son numéro de dossier chez vous : GH-0086-19-K. Philomène"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Date de naissance",
+     "value": "3 mai 2009",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "mai 2009"
+     ],
+     "contexts": [
+      "INS Jeune VERDIER-NDIAYE Sixtine Née le 3 mai 2009 (16 ans) Représentants légaux"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Adresse",
+     "value": "Lot. Les Genêts n° 14, chemin de Fontfroide",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Lot Les Genêts"
+     ],
+     "contexts": [
+      "ERDIER et Ousmane NDIAYE Adresse (mère) Lot. Les Genêts n° 14, chemin de Fontfroide Commune 63730 LES MARTRES-DE-"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Autre (employeur)",
+     "value": "lycée agricole de la Combe-Noire",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "lycée agricole de la Combe Noire"
+     ],
+     "contexts": [
+      "3730 LES MARTRES-DE-VEYRE Établissement lycée agricole de la Combe-Noire, 1re STAV Réf. dossier CJC-09"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Commune",
+     "value": "Cournon",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Cournon"
+     ],
+     "contexts": [
+      "t une semaine sur deux chez son père, à Cournon. Consommations Cannabis : pre"
+     ]
+    },
+    {
+     "doc": "jeu-fige/10-synthese-cjc-adolescente.docx",
+     "type": "Association",
+     "value": "Cercle d'épée des Volcans d'Auzon",
+     "occurrences": 1,
+     "missed": 1,
+     "left": [
+      "Cercle épée des Volcans Auzon"
+     ],
+     "contexts": [
+      "sse le son.\" Elle a arrêté l'escrime au Cercle d'épée des Volcans d'Auzon, où entraînait son père, et l"
+     ]
+    }
+   ],
+   "unread": [],
+   "passages": 170,
+   "damaged": [
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "passage": "première boisson dès 7 h",
+     "masked": "boisson"
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "passage": "confusion, nystagmus horizontal et ataxie, faisant porter le diagnostic d'encéphalopathie de Gayet-Wernicke",
+     "masked": "Gayet-Wernicke"
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "passage": "varices oesophagiennes de grade I, pas de syndrome de Mallory-Weiss",
+     "masked": "Mallory-Weiss"
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "passage": "MoCA à 19/30 à J6, avec atteinte du rappel différé : pas d'argument formel pour un syndrome de Korsakoff",
+     "masked": "Korsakoff"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "passage": "syndrome de Korsakoff débutant",
+     "masked": "Korsakoff"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "passage": "Verlaine et Marguerite Duras",
+     "masked": "Verlaine ; Marguerite Duras"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "passage": "Grober et Buschke, rappel libre total",
+     "masked": "Grober ; Buschke"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "passage": "Grober et Buschke, rappel total",
+     "masked": "Grober ; Buschke"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "passage": "L'encodage et le stockage sont préservés, sans fabulation ni désorientation : le profil n'est pas celui d'un syndrome de Korsakoff.",
+     "masked": "Korsakoff"
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "passage": "Pas d'argument à ce stade pour une maladie de Scheuermann ou un syndrome de la queue de cheval ?",
+     "masked": "Scheuermann"
+    }
+   ],
+   "lost": [
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "Partie médicale - à remplir par le médecin adresseur"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "Consolidation du sevrage alcool et benzodiazépines après hospitalisation du 01/09 au 12/09/2025."
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "bière forte 8 à 10 canettes/j, sevrée le 02/09"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "1 paquet/j, Fagerström 7, veut des patchs"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "Xanax jusqu'à 4 mg/j, relais Valium 15 mg/j"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "grattage occasionnel, pas de cannabis"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "1 crise convulsive en 2021, pas de DT"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "dépression, HAD D 13, pas d'idée suicidaire"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "HTA, polynévrite des MI, BMI 19"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "pénicilline (urticaire)"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "passage": "sertraline 100, diazépam 5-5-5, B1 B6, Aotal"
+    }
+   ],
+   "detections": 198,
+   "wrong": [
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "category": "SOIGNANT",
+     "source": "propagation",
+     "text": "boisson",
+     "context": "itre de vin blanc et 4 pastis, première boisson dès 7 h, tremblements matinau"
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Gayet Wernicke",
+     "context": "rter le diagnostic d'encéphalopathie de Gayet-Wernicke. Alcoolémie 2,1 g/L. Scanner"
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Mallory Weiss",
+     "context": "agiennes de grade I, pas de syndrome de Mallory-Weiss. Un avis hépatologique a été"
+    },
+    {
+     "doc": "jeu-fige/01-lettre-liaison-elsa.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Korsakoff",
+     "context": "s d'argument formel pour un syndrome de Korsakoff, à réévaluer après 6 semaines"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "category": "PATIENT",
+     "source": "name",
+     "text": "Nom",
+     "context": "emplir par le médecin adresseur Patient Nom de naissance MODESTE Nom d'us"
+    },
+    {
+     "doc": "jeu-fige/03-demande-admission-smra.pdf",
+     "category": "PATIENT",
+     "source": "propagation",
+     "text": "Nom",
+     "context": "esseur Patient Nom de naissance MODESTE Nom d'usage VANDENBUSSCHE Prénom"
+    },
+    {
+     "doc": "jeu-fige/06-rapport-social.docx",
+     "category": "PERSONNE",
+     "source": "name",
+     "text": "Noël",
+     "context": "Penne. Il n'a pas revu sa fille depuis Noël. Santé Trouble de l'usage de"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Korsakoff",
+     "context": "mande s'il faut craindre un syndrome de Korsakoff débutant ou une maladie d'Alz"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Verlaine",
+     "context": "on cherche ses clefs\", dit-elle, citant Verlaine et Marguerite Duras pour mont"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Marguerite Duras",
+     "context": "es clefs\", dit-elle, citant Verlaine et Marguerite Duras pour montrer que \"les vieux s"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Grober",
+     "context": "A 23/30 limite BEARNI 15/30 déficitaire Grober et Buschke, rappel libre tota"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Buschke",
+     "context": "mite BEARNI 15/30 déficitaire Grober et Buschke, rappel libre total 21/48 déf"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Grober",
+     "context": "e, rappel libre total 21/48 déficitaire Grober et Buschke, rappel total 45/4"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "propagation",
+     "text": "Buschke",
+     "context": "libre total 21/48 déficitaire Grober et Buschke, rappel total 45/48 normal Fi"
+    },
+    {
+     "doc": "jeu-fige/08-bilan-neuropsychologique.pdf",
+     "category": "PERSONNE",
+     "source": "propagation",
+     "text": "Korsakoff",
+     "context": "profil n'est pas celui d'un syndrome de Korsakoff. Il n'évoque pas non plus une"
+    },
+    {
+     "doc": "jeu-fige/09-courriels-medecin-traitant.txt",
+     "category": "PERSONNE",
+     "source": "ner",
+     "text": "Scheuermann",
+     "context": "argument à ce stade pour une maladie de Scheuermann ou un syndrome de la queue de"
+    }
+   ],
+   "leaks": 0
+  }
  },
  "history": [
   {
@@ -967,6 +3495,12 @@
       "occurrences": 10,
       "masked": 10
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 4,
       "removed": 4,
@@ -985,7 +3519,25 @@
       "occurrences": 12,
       "masked": 12
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
       "identifiers": 0,
       "removed": 0,
       "occurrences": 0,
@@ -1043,6 +3595,12 @@
       "occurrences": 10,
       "masked": 10
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 4,
       "removed": 4,
@@ -1061,7 +3619,25 @@
       "occurrences": 12,
       "masked": 12
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
       "identifiers": 0,
       "removed": 0,
       "occurrences": 0,
@@ -1119,6 +3695,12 @@
       "occurrences": 10,
       "masked": 10
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 4,
       "removed": 4,
@@ -1137,7 +3719,25 @@
       "occurrences": 12,
       "masked": 12
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
       "identifiers": 0,
       "removed": 0,
       "occurrences": 0,
@@ -1195,6 +3795,12 @@
       "occurrences": 10,
       "masked": 10
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 4,
       "removed": 4,
@@ -1213,7 +3819,25 @@
       "occurrences": 12,
       "masked": 12
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
       "identifiers": 0,
       "removed": 0,
       "occurrences": 0,
@@ -1275,6 +3899,12 @@
       "occurrences": 43,
       "masked": 43
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 16,
       "removed": 16,
@@ -1293,7 +3923,25 @@
       "occurrences": 29,
       "masked": 29
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
       "identifiers": 0,
       "removed": 0,
       "occurrences": 0,
@@ -1351,6 +3999,12 @@
       "occurrences": 43,
       "masked": 43
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 16,
       "removed": 16,
@@ -1369,7 +4023,25 @@
       "occurrences": 29,
       "masked": 29
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
       "identifiers": 0,
       "removed": 0,
       "occurrences": 0,
@@ -1427,6 +4099,12 @@
       "occurrences": 43,
       "masked": 43
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 16,
       "removed": 16,
@@ -1445,7 +4123,25 @@
       "occurrences": 29,
       "masked": 29
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
       "identifiers": 0,
       "removed": 0,
       "occurrences": 0,
@@ -1503,6 +4199,12 @@
       "occurrences": 43,
       "masked": 43
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 16,
       "removed": 16,
@@ -1521,7 +4223,25 @@
       "occurrences": 29,
       "masked": 29
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
       "identifiers": 0,
       "removed": 0,
       "occurrences": 0,
@@ -1583,6 +4303,12 @@
       "occurrences": 141,
       "masked": 141
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 12,
       "removed": 12,
@@ -1601,10 +4327,28 @@
       "occurrences": 87,
       "masked": 80
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
       "identifiers": 1,
       "removed": 0,
       "occurrences": 2,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
       "masked": 0
      }
     },
@@ -1790,6 +4534,12 @@
       "occurrences": 141,
       "masked": 141
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 12,
       "removed": 12,
@@ -1808,10 +4558,28 @@
       "occurrences": 87,
       "masked": 80
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
       "identifiers": 1,
       "removed": 0,
       "occurrences": 2,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
       "masked": 0
      }
     },
@@ -1960,6 +4728,12 @@
       "occurrences": 141,
       "masked": 141
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 12,
       "removed": 12,
@@ -1978,10 +4752,28 @@
       "occurrences": 87,
       "masked": 87
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
       "identifiers": 1,
       "removed": 0,
       "occurrences": 2,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
       "masked": 0
      }
     },
@@ -2049,6 +4841,12 @@
       "occurrences": 141,
       "masked": 141
      },
+     "N° professionnel (RPPS, ADELI)": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Téléphone": {
       "identifiers": 12,
       "removed": 12,
@@ -2067,10 +4865,28 @@
       "occurrences": 87,
       "masked": 87
      },
+     "Commune": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
      "Autre (employeur)": {
       "identifiers": 1,
       "removed": 0,
       "occurrences": 2,
+      "masked": 0
+     },
+     "Association": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
+      "masked": 0
+     },
+     "Surnom ou plaque": {
+      "identifiers": 0,
+      "removed": 0,
+      "occurrences": 0,
       "masked": 0
      }
     },
