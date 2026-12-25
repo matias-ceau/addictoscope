@@ -1,7 +1,7 @@
 /** Pure helpers of eval-pseudonymisation.ts, tested in tests/eval-lib.test.ts. */
 import { foldChars } from "../src/pii/detect";
 
-export const TYPES = ["Nom de famille", "Prénom", "Date de naissance", "IPP", "NIR", "N° de dossier ou de séjour", "Téléphone", "E-mail", "Adresse", "Commune", "Autre (employeur)", "Association", "Surnom ou plaque"] as const;
+export const TYPES = ["Nom de famille", "Prénom", "Date de naissance", "IPP", "NIR", "N° de dossier ou de séjour", "N° professionnel (RPPS, ADELI)", "Téléphone", "E-mail", "Adresse", "Commune", "Autre (employeur)", "Association", "Surnom ou plaque"] as const;
 export type IdentifierType = (typeof TYPES)[number];
 
 /** What ground_truth.json does not say and the shape does not tell. */

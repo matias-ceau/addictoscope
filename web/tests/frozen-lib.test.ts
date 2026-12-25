@@ -24,8 +24,8 @@ describe("parseSource", () => {
   });
 
   it("tells a social security number from another number", () => {
-    const types = parseSource("{i:1 67 03 67 990 118 08} {i:RC25-118} {c:Fumel}").marks.map(markType);
-    expect(types).toEqual(["NIR", "N° de dossier ou de séjour", "Commune"]);
+    const types = parseSource("{i:1 67 03 67 990 118 08} {i:RC25-118} {i:149900817} {c:Fumel}").marks.map(markType);
+    expect(types).toEqual(["NIR", "N° de dossier ou de séjour", "N° professionnel (RPPS, ADELI)", "Commune"]);
   });
 });
 

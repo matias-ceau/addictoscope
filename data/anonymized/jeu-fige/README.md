@@ -33,7 +33,8 @@ fichier et la CI échoue si l'un d'eux change (`scripts/check_frozen_set.py`).
 - `a_garder` : passages cliniques à ne pas masquer (scores, maladies et tests
   portant un nom propre, sigles, médicaments, résultats) ;
 - `neutre` : structures de soins et leurs coordonnées générales, ni exigées ni
-  interdites.
+  interdites. Un cabinet de médecin désigne une personne : ses deux adresses sont
+  comptées parmi les identifiants à masquer.
 
 Les communes, employeurs et associations sont comptés parce qu'ils permettent de
 retrouver une personne. La vérité des anciens documents ne les liste pas toujours :
@@ -41,10 +42,11 @@ comparer les deux jeux catégorie par catégorie.
 
 ## Rien de réel
 
-Personnes, entreprises et associations sont inventées. Les téléphones
+Personnes, entreprises et associations sont inventées ; des homonymes peuvent
+exister (un « Relais du Pont-Vieux », par exemple), sans aucun lien. Les téléphones
 sont pris dans les plages réservées à la fiction par l'Arcep, les courriels
 finissent par `.example`, les numéros de sécurité sociale portent un code de
-commune qui n'existe pas. Seuls les noms de communes, de médicaments et de
-tests sont réels.
+commune qui n'existe pas. Restent réels des noms publics : communes, médicaments,
+tests, écrivains cités, organismes nationaux.
 
 `scripts/make_frozen_set.py` garde la trace de la fabrication.

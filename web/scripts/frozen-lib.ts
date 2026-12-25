@@ -44,7 +44,15 @@ const BY_CODE: Record<string, IdentifierType> = {
   s: "Association",
   x: "Surnom ou plaque",
 };
+/** Numbers whose shape does not tell what they are; the set is frozen. */
+const NUMBERS: Record<string, IdentifierType> = {
+  "900417733": "IPP",
+  "10099912345": "N° professionnel (RPPS, ADELI)",
+  "10099967890": "N° professionnel (RPPS, ADELI)",
+  "149900817": "N° professionnel (RPPS, ADELI)",
+};
 export function markType(mark: Mark): IdentifierType {
+  if (mark.code === "i" && NUMBERS[mark.value]) return NUMBERS[mark.value];
   if (mark.code === "i") return mark.value.replace(/\s/g, "").length === 15 ? "NIR" : "N° de dossier ou de séjour";
   return BY_CODE[mark.code];
 }

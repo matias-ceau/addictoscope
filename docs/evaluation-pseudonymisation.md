@@ -33,7 +33,7 @@ rue, employeurs, associations, prénoms rares, maladies et tests portant un nom.
 | Passages cliniques touchés par un masque | 2/170 (1,1 %) | 10/170 (5,8 %) |
 
 Avec le modèle local, par type : téléphones 20/20, e-mails 6/6, NIR 4/4, noms
-75/79, prénoms 79/86, communes 12/18, numéros de dossier 7/11, dates de
+75/79, prénoms 79/86, communes 12/18, numéros de dossier 3/7, dates de
 naissance 5/10, **adresses 0/15, employeurs 0/12, associations 0/7**.
 
 Ce qui échappe :
